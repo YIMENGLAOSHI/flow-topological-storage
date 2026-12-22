@@ -1,0 +1,31 @@
+{
+  "n": 6,
+  "classes": 156,
+  "note": "exploratory; redundancy trade-off",
+  "k_tests": [
+    {
+      "K": 2,
+      "bits": 1.0,
+      "one_vertex_preservation": 0.9936,
+      "two_vertices_preservation": 0.9679
+    },
+    {
+      "K": 4,
+      "bits": 2.0,
+      "one_vertex_preservation": 0.6335,
+      "two_vertices_preservation": 0.156
+    },
+    {
+      "K": 8,
+      "bits": 3.0,
+      "one_vertex_preservation": 0.2009,
+      "two_vertices_preservation": 0.0573
+    },
+    {
+      "K": 16,
+      "bits": 4.0,
+      "one_vertex_preservation": 0.1453,
+      "two_vertices_preservation": 0.0436
+    }
+  ]
+}

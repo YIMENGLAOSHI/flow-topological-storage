@@ -1,0 +1,91 @@
+{
+  "n_max": 6,
+  "per_n": {
+    "1": {
+      "labelled_graphs": 1,
+      "distinct_charpoly": 1,
+      "distinct_charpoly_plus_degree": 1,
+      "unlabelled_graphs_reference": 1,
+      "charpoly_cannot_separate": false,
+      "combined_fingerprint_complete": true,
+      "codebook_bits": 0,
+      "seconds": 0.0
+    },
+    "2": {
+      "labelled_graphs": 2,
+      "distinct_charpoly": 2,
+      "distinct_charpoly_plus_degree": 2,
+      "unlabelled_graphs_reference": 2,
+      "charpoly_cannot_separate": false,
+      "combined_fingerprint_complete": true,
+      "codebook_bits": 1.0,
+      "seconds": 0.0
+    },
+    "3": {
+      "labelled_graphs": 8,
+      "distinct_charpoly": 4,
+      "distinct_charpoly_plus_degree": 4,
+      "unlabelled_graphs_reference": 4,
+      "charpoly_cannot_separate": false,
+      "combined_fingerprint_complete": true,
+      "codebook_bits": 2.0,
+      "seconds": 0.0
+    },
+    "4": {
+      "labelled_graphs": 64,
+      "distinct_charpoly": 11,
+      "distinct_charpoly_plus_degree": 11,
+      "unlabelled_graphs_reference": 11,
+      "charpoly_cannot_separate": false,
+      "combined_fingerprint_complete": true,
+      "codebook_bits": 3.459,
+      "seconds": 0.0
+    },
+    "5": {
+      "labelled_graphs": 1024,
+      "distinct_charpoly": 34,
+      "distinct_charpoly_plus_degree": 34,
+      "unlabelled_graphs_reference": 34,
+      "charpoly_cannot_separate": false,
+      "combined_fingerprint_complete": true,
+      "codebook_bits": 5.087,
+      "seconds": 0.06
+    },
+    "6": {
+      "labelled_graphs": 32768,
+      "distinct_charpoly": 154,
+      "distinct_charpoly_plus_degree": 156,
+      "unlabelled_graphs_reference": 156,
+      "charpoly_cannot_separate": true,
+      "combined_fingerprint_complete": true,
+      "codebook_bits": 7.285,
+      "seconds": 3.46
+    }
+  },
+  "robustness": {
+    "one_vertex": {
+      "n": 6,
+      "vertices_removed": 1,
+      "trials": 936,
+      "exact_match_rate": 0.0566,
+      "nearest_neighbour_top1_accuracy": 0.0545
+    },
+    "30_percent": {
+      "n": 6,
+      "vertices_removed": 2,
+      "trials": 2340,
+      "exact_match_rate": 0.0145,
+      "nearest_neighbour_top1_accuracy": 0.0141
+    }
+  },
+  "verdict": {
+    "H_C3_collision_detected": true,
+    "H_C3_collision_sizes": [
+      6
+    ],
+    "H_C3_combined_complete_at_nmax": true,
+    "H_C2_exact_match_threshold": 0.5,
+    "H_C2_passes": false,
+    "note": "H-C2 threshold from pre-registration: >=50% exact match after 30% vertex loss"
+  }
+}
