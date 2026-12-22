@@ -603,7 +603,7 @@
           }
         }
       },
-      "seconds": 4.6
+      "seconds": 5.0
     },
     {
       "name": "n8_sample",
@@ -904,7 +904,7 @@
           }
         }
       },
-      "seconds": 3.7
+      "seconds": 4.0
     },
     {
       "name": "n6_udisk_r0.35",
@@ -1205,7 +1205,7 @@
           }
         }
       },
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "name": "n6_udisk_r0.50",
@@ -2109,7 +2109,7 @@
           }
         }
       },
-      "seconds": 1.3
+      "seconds": 1.5
     },
     {
       "name": "n8_udisk_r0.50",
@@ -2410,7 +2410,7 @@
           }
         }
       },
-      "seconds": 1.6
+      "seconds": 1.8
     },
     {
       "name": "n8_udisk_r0.65",
@@ -2711,7 +2711,7 @@
           }
         }
       },
-      "seconds": 1.8
+      "seconds": 1.9
     }
   ],
   "verdict": {

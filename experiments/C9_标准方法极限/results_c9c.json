@@ -1,0 +1,2529 @@
+{
+  "threshold": 0.5,
+  "net_min": 0.05,
+  "codebook": "rank-quantile strictly balanced",
+  "per_n": {
+    "6": {
+      "graphs": 156,
+      "invariants": {
+        "FIEDLER": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                78,
+                78
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 769,
+              "total": 936,
+              "preservation": 0.8216,
+              "majority_baseline": 0.5,
+              "net_gain": 0.3216,
+              "ci95": [
+                0.7958,
+                0.8448
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 1775,
+              "total": 2340,
+              "preservation": 0.7585,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2585,
+              "ci95": [
+                0.7408,
+                0.7755
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v1": {
+              "kept": 468,
+              "total": 936,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.468,
+                0.532
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 1170,
+              "total": 2340,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4798,
+                0.5202
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 899,
+              "total": 1170,
+              "preservation": 0.7684,
+              "majority_baseline": 0.6214,
+              "net_gain": 0.147,
+              "ci95": [
+                0.7433,
+                0.7916
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 2681,
+              "total": 4320,
+              "preservation": 0.6206,
+              "majority_baseline": 0.7301,
+              "net_gain": -0.1095,
+              "ci95": [
+                0.606,
+                0.635
+              ],
+              "verdict": "REFUTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                39,
+                39,
+                39,
+                39
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 588,
+              "total": 936,
+              "preservation": 0.6282,
+              "majority_baseline": 0.25,
+              "net_gain": 0.3782,
+              "ci95": [
+                0.5968,
+                0.6586
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 1133,
+              "total": 2340,
+              "preservation": 0.4842,
+              "majority_baseline": 0.25,
+              "net_gain": 0.2342,
+              "ci95": [
+                0.464,
+                0.5044
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 234,
+              "total": 936,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2233,
+                0.2787
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 585,
+              "total": 2340,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2329,
+                0.2679
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 676,
+              "total": 1170,
+              "preservation": 0.5778,
+              "majority_baseline": 0.3504,
+              "net_gain": 0.2274,
+              "ci95": [
+                0.5493,
+                0.6058
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 1475,
+              "total": 4320,
+              "preservation": 0.3414,
+              "majority_baseline": 0.4623,
+              "net_gain": -0.1208,
+              "ci95": [
+                0.3274,
+                0.3557
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "SPECTRAL_RADIUS": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                78,
+                78
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 468,
+              "total": 936,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.468,
+                0.532
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_v2": {
+              "kept": 1170,
+              "total": 2340,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4798,
+                0.5202
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 468,
+              "total": 936,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.468,
+                0.532
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 1170,
+              "total": 2340,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4798,
+                0.5202
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 1057,
+              "total": 1170,
+              "preservation": 0.9034,
+              "majority_baseline": 0.6214,
+              "net_gain": 0.2821,
+              "ci95": [
+                0.8851,
+                0.919
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 3376,
+              "total": 4320,
+              "preservation": 0.7815,
+              "majority_baseline": 0.7301,
+              "net_gain": 0.0514,
+              "ci95": [
+                0.7689,
+                0.7936
+              ],
+              "verdict": "SUPPORTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                39,
+                39,
+                39,
+                39
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 293,
+              "total": 936,
+              "preservation": 0.313,
+              "majority_baseline": 0.25,
+              "net_gain": 0.063,
+              "ci95": [
+                0.2841,
+                0.3435
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_v2": {
+              "kept": 585,
+              "total": 2340,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2329,
+                0.2679
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 293,
+              "total": 936,
+              "preservation": 0.313,
+              "majority_baseline": 0.25,
+              "net_gain": 0.063,
+              "ci95": [
+                0.2841,
+                0.3435
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 585,
+              "total": 2340,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2329,
+                0.2679
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 801,
+              "total": 1170,
+              "preservation": 0.6846,
+              "majority_baseline": 0.3368,
+              "net_gain": 0.3479,
+              "ci95": [
+                0.6574,
+                0.7106
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 1912,
+              "total": 4320,
+              "preservation": 0.4426,
+              "majority_baseline": 0.4347,
+              "net_gain": 0.0079,
+              "ci95": [
+                0.4278,
+                0.4574
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "MEAN_DEGREE": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                78,
+                78
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 663,
+              "total": 936,
+              "preservation": 0.7083,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2083,
+              "ci95": [
+                0.6784,
+                0.7366
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 1254,
+              "total": 2340,
+              "preservation": 0.5359,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0359,
+              "ci95": [
+                0.5156,
+                0.556
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 557,
+              "total": 936,
+              "preservation": 0.5951,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0951,
+              "ci95": [
+                0.5633,
+                0.6261
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v2": {
+              "kept": 1170,
+              "total": 2340,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4798,
+                0.5202
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 978,
+              "total": 1170,
+              "preservation": 0.8359,
+              "majority_baseline": 0.6368,
+              "net_gain": 0.1991,
+              "ci95": [
+                0.8136,
+                0.856
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 2892,
+              "total": 4320,
+              "preservation": 0.6694,
+              "majority_baseline": 0.7593,
+              "net_gain": -0.0898,
+              "ci95": [
+                0.6553,
+                0.6833
+              ],
+              "verdict": "REFUTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                39,
+                39,
+                39,
+                39
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 441,
+              "total": 936,
+              "preservation": 0.4712,
+              "majority_baseline": 0.25,
+              "net_gain": 0.2212,
+              "ci95": [
+                0.4394,
+                0.5032
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_v2": {
+              "kept": 720,
+              "total": 2340,
+              "preservation": 0.3077,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0577,
+              "ci95": [
+                0.2893,
+                0.3267
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 273,
+              "total": 936,
+              "preservation": 0.2917,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0417,
+              "ci95": [
+                0.2634,
+                0.3216
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 586,
+              "total": 2340,
+              "preservation": 0.2504,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0004,
+              "ci95": [
+                0.2333,
+                0.2684
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 684,
+              "total": 1170,
+              "preservation": 0.5846,
+              "majority_baseline": 0.3573,
+              "net_gain": 0.2274,
+              "ci95": [
+                0.5561,
+                0.6125
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 993,
+              "total": 4320,
+              "preservation": 0.2299,
+              "majority_baseline": 0.4787,
+              "net_gain": -0.2488,
+              "ci95": [
+                0.2176,
+                0.2426
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "MOM": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                78,
+                78
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 663,
+              "total": 936,
+              "preservation": 0.7083,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2083,
+              "ci95": [
+                0.6784,
+                0.7366
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 1254,
+              "total": 2340,
+              "preservation": 0.5359,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0359,
+              "ci95": [
+                0.5156,
+                0.556
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 557,
+              "total": 936,
+              "preservation": 0.5951,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0951,
+              "ci95": [
+                0.5633,
+                0.6261
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v2": {
+              "kept": 1170,
+              "total": 2340,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4798,
+                0.5202
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 978,
+              "total": 1170,
+              "preservation": 0.8359,
+              "majority_baseline": 0.6368,
+              "net_gain": 0.1991,
+              "ci95": [
+                0.8136,
+                0.856
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 2892,
+              "total": 4320,
+              "preservation": 0.6694,
+              "majority_baseline": 0.7593,
+              "net_gain": -0.0898,
+              "ci95": [
+                0.6553,
+                0.6833
+              ],
+              "verdict": "REFUTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                39,
+                39,
+                39,
+                39
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 443,
+              "total": 936,
+              "preservation": 0.4733,
+              "majority_baseline": 0.25,
+              "net_gain": 0.2233,
+              "ci95": [
+                0.4415,
+                0.5053
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_v2": {
+              "kept": 721,
+              "total": 2340,
+              "preservation": 0.3081,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0581,
+              "ci95": [
+                0.2897,
+                0.3271
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 281,
+              "total": 936,
+              "preservation": 0.3002,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0502,
+              "ci95": [
+                0.2717,
+                0.3303
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 588,
+              "total": 2340,
+              "preservation": 0.2513,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0013,
+              "ci95": [
+                0.2341,
+                0.2693
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 684,
+              "total": 1170,
+              "preservation": 0.5846,
+              "majority_baseline": 0.3573,
+              "net_gain": 0.2274,
+              "ci95": [
+                0.5561,
+                0.6125
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 993,
+              "total": 4320,
+              "preservation": 0.2299,
+              "majority_baseline": 0.4787,
+              "net_gain": -0.2488,
+              "ci95": [
+                0.2176,
+                0.2426
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "EDGES": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                78,
+                78
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 557,
+              "total": 936,
+              "preservation": 0.5951,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0951,
+              "ci95": [
+                0.5633,
+                0.6261
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 1170,
+              "total": 2340,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4798,
+                0.5202
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 557,
+              "total": 936,
+              "preservation": 0.5951,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0951,
+              "ci95": [
+                0.5633,
+                0.6261
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v2": {
+              "kept": 1170,
+              "total": 2340,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4798,
+                0.5202
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 978,
+              "total": 1170,
+              "preservation": 0.8359,
+              "majority_baseline": 0.6368,
+              "net_gain": 0.1991,
+              "ci95": [
+                0.8136,
+                0.856
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 2892,
+              "total": 4320,
+              "preservation": 0.6694,
+              "majority_baseline": 0.7593,
+              "net_gain": -0.0898,
+              "ci95": [
+                0.6553,
+                0.6833
+              ],
+              "verdict": "REFUTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                39,
+                39,
+                39,
+                39
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 273,
+              "total": 936,
+              "preservation": 0.2917,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0417,
+              "ci95": [
+                0.2634,
+                0.3216
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_v2": {
+              "kept": 586,
+              "total": 2340,
+              "preservation": 0.2504,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0004,
+              "ci95": [
+                0.2333,
+                0.2684
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 273,
+              "total": 936,
+              "preservation": 0.2917,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0417,
+              "ci95": [
+                0.2634,
+                0.3216
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 586,
+              "total": 2340,
+              "preservation": 0.2504,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0004,
+              "ci95": [
+                0.2333,
+                0.2684
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 684,
+              "total": 1170,
+              "preservation": 0.5846,
+              "majority_baseline": 0.3573,
+              "net_gain": 0.2274,
+              "ci95": [
+                0.5561,
+                0.6125
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 993,
+              "total": 4320,
+              "preservation": 0.2299,
+              "majority_baseline": 0.4787,
+              "net_gain": -0.2488,
+              "ci95": [
+                0.2176,
+                0.2426
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "DIAMETER": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                78,
+                78
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 727,
+              "total": 936,
+              "preservation": 0.7767,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2767,
+              "ci95": [
+                0.7489,
+                0.8022
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 1699,
+              "total": 2340,
+              "preservation": 0.7261,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2261,
+              "ci95": [
+                0.7076,
+                0.7438
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v1": {
+              "kept": 468,
+              "total": 936,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.468,
+                0.532
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 1170,
+              "total": 2340,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4798,
+                0.5202
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 915,
+              "total": 1170,
+              "preservation": 0.7821,
+              "majority_baseline": 0.594,
+              "net_gain": 0.188,
+              "ci95": [
+                0.7575,
+                0.8048
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 3370,
+              "total": 4320,
+              "preservation": 0.7801,
+              "majority_baseline": 0.6789,
+              "net_gain": 0.1012,
+              "ci95": [
+                0.7675,
+                0.7922
+              ],
+              "verdict": "SUPPORTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                39,
+                39,
+                39,
+                39
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 476,
+              "total": 936,
+              "preservation": 0.5085,
+              "majority_baseline": 0.25,
+              "net_gain": 0.2585,
+              "ci95": [
+                0.4765,
+                0.5405
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 767,
+              "total": 2340,
+              "preservation": 0.3278,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0778,
+              "ci95": [
+                0.3091,
+                0.3471
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 234,
+              "total": 936,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2233,
+                0.2787
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 585,
+              "total": 2340,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2329,
+                0.2679
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 474,
+              "total": 1170,
+              "preservation": 0.4051,
+              "majority_baseline": 0.3017,
+              "net_gain": 0.1034,
+              "ci95": [
+                0.3774,
+                0.4335
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e2": {
+              "kept": 1306,
+              "total": 4320,
+              "preservation": 0.3023,
+              "majority_baseline": 0.3611,
+              "net_gain": -0.0588,
+              "ci95": [
+                0.2888,
+                0.3162
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "TRANSITIVITY": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                78,
+                78
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 766,
+              "total": 936,
+              "preservation": 0.8184,
+              "majority_baseline": 0.5,
+              "net_gain": 0.3184,
+              "ci95": [
+                0.7924,
+                0.8418
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 1698,
+              "total": 2340,
+              "preservation": 0.7256,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2256,
+              "ci95": [
+                0.7072,
+                0.7433
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v1": {
+              "kept": 766,
+              "total": 936,
+              "preservation": 0.8184,
+              "majority_baseline": 0.5,
+              "net_gain": 0.3184,
+              "ci95": [
+                0.7924,
+                0.8418
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v2": {
+              "kept": 1698,
+              "total": 2340,
+              "preservation": 0.7256,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2256,
+              "ci95": [
+                0.7072,
+                0.7433
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e1": {
+              "kept": 986,
+              "total": 1170,
+              "preservation": 0.8427,
+              "majority_baseline": 0.5889,
+              "net_gain": 0.2538,
+              "ci95": [
+                0.8208,
+                0.8625
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 3191,
+              "total": 4320,
+              "preservation": 0.7387,
+              "majority_baseline": 0.6752,
+              "net_gain": 0.0634,
+              "ci95": [
+                0.7253,
+                0.7515
+              ],
+              "verdict": "SUPPORTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                39,
+                39,
+                39,
+                39
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 578,
+              "total": 936,
+              "preservation": 0.6175,
+              "majority_baseline": 0.25,
+              "net_gain": 0.3675,
+              "ci95": [
+                0.586,
+                0.6481
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 1024,
+              "total": 2340,
+              "preservation": 0.4376,
+              "majority_baseline": 0.25,
+              "net_gain": 0.1876,
+              "ci95": [
+                0.4176,
+                0.4578
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 578,
+              "total": 936,
+              "preservation": 0.6175,
+              "majority_baseline": 0.25,
+              "net_gain": 0.3675,
+              "ci95": [
+                0.586,
+                0.6481
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v2": {
+              "kept": 1024,
+              "total": 2340,
+              "preservation": 0.4376,
+              "majority_baseline": 0.25,
+              "net_gain": 0.1876,
+              "ci95": [
+                0.4176,
+                0.4578
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 716,
+              "total": 1170,
+              "preservation": 0.612,
+              "majority_baseline": 0.3137,
+              "net_gain": 0.2983,
+              "ci95": [
+                0.5837,
+                0.6395
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 1707,
+              "total": 4320,
+              "preservation": 0.3951,
+              "majority_baseline": 0.3912,
+              "net_gain": 0.0039,
+              "ci95": [
+                0.3807,
+                0.4098
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        }
+      },
+      "headline": {
+        "del_v1": {
+          "best_K4_preservation": 0.6282,
+          "best_invariant": "FIEDLER",
+          "any_supported": true,
+          "best_K2_preservation": 0.8216
+        },
+        "del_v2": {
+          "best_K4_preservation": 0.4842,
+          "best_invariant": "FIEDLER",
+          "any_supported": false,
+          "best_K2_preservation": 0.7585
+        },
+        "iso_v1": {
+          "best_K4_preservation": 0.6175,
+          "best_invariant": "TRANSITIVITY",
+          "any_supported": true,
+          "best_K2_preservation": 0.8184
+        },
+        "iso_v2": {
+          "best_K4_preservation": 0.4376,
+          "best_invariant": "TRANSITIVITY",
+          "any_supported": false,
+          "best_K2_preservation": 0.7256
+        },
+        "del_e1": {
+          "best_K4_preservation": 0.6846,
+          "best_invariant": "SPECTRAL_RADIUS",
+          "any_supported": true,
+          "best_K2_preservation": 0.9034
+        },
+        "del_e2": {
+          "best_K4_preservation": 0.4426,
+          "best_invariant": "SPECTRAL_RADIUS",
+          "any_supported": false,
+          "best_K2_preservation": 0.7815
+        }
+      }
+    },
+    "7": {
+      "graphs": 1044,
+      "invariants": {
+        "FIEDLER": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                522,
+                522
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 5631,
+              "total": 7308,
+              "preservation": 0.7705,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2705,
+              "ci95": [
+                0.7607,
+                0.78
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 14741,
+              "total": 21924,
+              "preservation": 0.6724,
+              "majority_baseline": 0.5,
+              "net_gain": 0.1724,
+              "ci95": [
+                0.6661,
+                0.6786
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v1": {
+              "kept": 3654,
+              "total": 7308,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4885,
+                0.5115
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 10962,
+              "total": 21924,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4934,
+                0.5066
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 8557,
+              "total": 10962,
+              "preservation": 0.7806,
+              "majority_baseline": 0.593,
+              "net_gain": 0.1876,
+              "ci95": [
+                0.7728,
+                0.7883
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 37113,
+              "total": 56318,
+              "preservation": 0.659,
+              "majority_baseline": 0.6808,
+              "net_gain": -0.0218,
+              "ci95": [
+                0.6551,
+                0.6629
+              ],
+              "verdict": "REFUTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                261,
+                261,
+                261,
+                261
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 4604,
+              "total": 7308,
+              "preservation": 0.63,
+              "majority_baseline": 0.25,
+              "net_gain": 0.38,
+              "ci95": [
+                0.6189,
+                0.641
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 10647,
+              "total": 21924,
+              "preservation": 0.4856,
+              "majority_baseline": 0.25,
+              "net_gain": 0.2356,
+              "ci95": [
+                0.479,
+                0.4922
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 1827,
+              "total": 7308,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2402,
+                0.2601
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 5481,
+              "total": 21924,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2443,
+                0.2558
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 6724,
+              "total": 10962,
+              "preservation": 0.6134,
+              "majority_baseline": 0.3286,
+              "net_gain": 0.2848,
+              "ci95": [
+                0.6042,
+                0.6225
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 22428,
+              "total": 56318,
+              "preservation": 0.3982,
+              "majority_baseline": 0.4164,
+              "net_gain": -0.0181,
+              "ci95": [
+                0.3942,
+                0.4023
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "SPECTRAL_RADIUS": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                522,
+                522
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 5310,
+              "total": 7308,
+              "preservation": 0.7266,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2266,
+              "ci95": [
+                0.7163,
+                0.7367
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 10962,
+              "total": 21924,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4934,
+                0.5066
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 5310,
+              "total": 7308,
+              "preservation": 0.7266,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2266,
+              "ci95": [
+                0.7163,
+                0.7367
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v2": {
+              "kept": 10962,
+              "total": 21924,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4934,
+                0.5066
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 9684,
+              "total": 10962,
+              "preservation": 0.8834,
+              "majority_baseline": 0.5929,
+              "net_gain": 0.2905,
+              "ci95": [
+                0.8773,
+                0.8893
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 44577,
+              "total": 56318,
+              "preservation": 0.7915,
+              "majority_baseline": 0.6811,
+              "net_gain": 0.1104,
+              "ci95": [
+                0.7881,
+                0.7949
+              ],
+              "verdict": "SUPPORTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                261,
+                261,
+                261,
+                261
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 2296,
+              "total": 7308,
+              "preservation": 0.3142,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0642,
+              "ci95": [
+                0.3036,
+                0.3249
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_v2": {
+              "kept": 5481,
+              "total": 21924,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2443,
+                0.2558
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 2296,
+              "total": 7308,
+              "preservation": 0.3142,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0642,
+              "ci95": [
+                0.3036,
+                0.3249
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 5481,
+              "total": 21924,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2443,
+                0.2558
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 7807,
+              "total": 10962,
+              "preservation": 0.7122,
+              "majority_baseline": 0.3215,
+              "net_gain": 0.3907,
+              "ci95": [
+                0.7036,
+                0.7206
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 27482,
+              "total": 56318,
+              "preservation": 0.488,
+              "majority_baseline": 0.4022,
+              "net_gain": 0.0858,
+              "ci95": [
+                0.4839,
+                0.4921
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "MEAN_DEGREE": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                522,
+                522
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 4996,
+              "total": 7308,
+              "preservation": 0.6836,
+              "majority_baseline": 0.5,
+              "net_gain": 0.1836,
+              "ci95": [
+                0.6729,
+                0.6942
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 12598,
+              "total": 21924,
+              "preservation": 0.5746,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0746,
+              "ci95": [
+                0.5681,
+                0.5812
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v1": {
+              "kept": 4332,
+              "total": 7308,
+              "preservation": 0.5928,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0928,
+              "ci95": [
+                0.5815,
+                0.604
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v2": {
+              "kept": 10962,
+              "total": 21924,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4934,
+                0.5066
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 9334,
+              "total": 10962,
+              "preservation": 0.8515,
+              "majority_baseline": 0.6076,
+              "net_gain": 0.2438,
+              "ci95": [
+                0.8447,
+                0.858
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 39532,
+              "total": 56318,
+              "preservation": 0.7019,
+              "majority_baseline": 0.7095,
+              "net_gain": -0.0076,
+              "ci95": [
+                0.6982,
+                0.7057
+              ],
+              "verdict": "REFUTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                261,
+                261,
+                261,
+                261
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 3430,
+              "total": 7308,
+              "preservation": 0.4693,
+              "majority_baseline": 0.25,
+              "net_gain": 0.2193,
+              "ci95": [
+                0.4579,
+                0.4808
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_v2": {
+              "kept": 6703,
+              "total": 21924,
+              "preservation": 0.3057,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0557,
+              "ci95": [
+                0.2997,
+                0.3119
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 2067,
+              "total": 7308,
+              "preservation": 0.2828,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0328,
+              "ci95": [
+                0.2726,
+                0.2933
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 5484,
+              "total": 21924,
+              "preservation": 0.2501,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0001,
+              "ci95": [
+                0.2444,
+                0.2559
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 6840,
+              "total": 10962,
+              "preservation": 0.624,
+              "majority_baseline": 0.3354,
+              "net_gain": 0.2885,
+              "ci95": [
+                0.6149,
+                0.633
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 15323,
+              "total": 56318,
+              "preservation": 0.2721,
+              "majority_baseline": 0.4326,
+              "net_gain": -0.1605,
+              "ci95": [
+                0.2684,
+                0.2758
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "MOM": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                522,
+                522
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 5111,
+              "total": 7308,
+              "preservation": 0.6994,
+              "majority_baseline": 0.5,
+              "net_gain": 0.1994,
+              "ci95": [
+                0.6888,
+                0.7098
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 12598,
+              "total": 21924,
+              "preservation": 0.5746,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0746,
+              "ci95": [
+                0.5681,
+                0.5812
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v1": {
+              "kept": 4332,
+              "total": 7308,
+              "preservation": 0.5928,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0928,
+              "ci95": [
+                0.5815,
+                0.604
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v2": {
+              "kept": 10962,
+              "total": 21924,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4934,
+                0.5066
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 9334,
+              "total": 10962,
+              "preservation": 0.8515,
+              "majority_baseline": 0.6076,
+              "net_gain": 0.2438,
+              "ci95": [
+                0.8447,
+                0.858
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 39532,
+              "total": 56318,
+              "preservation": 0.7019,
+              "majority_baseline": 0.7095,
+              "net_gain": -0.0076,
+              "ci95": [
+                0.6982,
+                0.7057
+              ],
+              "verdict": "REFUTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                261,
+                261,
+                261,
+                261
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 3310,
+              "total": 7308,
+              "preservation": 0.4529,
+              "majority_baseline": 0.25,
+              "net_gain": 0.2029,
+              "ci95": [
+                0.4415,
+                0.4644
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_v2": {
+              "kept": 6750,
+              "total": 21924,
+              "preservation": 0.3079,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0579,
+              "ci95": [
+                0.3018,
+                0.314
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 2101,
+              "total": 7308,
+              "preservation": 0.2875,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0375,
+              "ci95": [
+                0.2772,
+                0.298
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 5486,
+              "total": 21924,
+              "preservation": 0.2502,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0002,
+              "ci95": [
+                0.2445,
+                0.256
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 6840,
+              "total": 10962,
+              "preservation": 0.624,
+              "majority_baseline": 0.3354,
+              "net_gain": 0.2885,
+              "ci95": [
+                0.6149,
+                0.633
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 15323,
+              "total": 56318,
+              "preservation": 0.2721,
+              "majority_baseline": 0.4326,
+              "net_gain": -0.1605,
+              "ci95": [
+                0.2684,
+                0.2758
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "EDGES": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                522,
+                522
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 4332,
+              "total": 7308,
+              "preservation": 0.5928,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0928,
+              "ci95": [
+                0.5815,
+                0.604
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 10962,
+              "total": 21924,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4934,
+                0.5066
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 4332,
+              "total": 7308,
+              "preservation": 0.5928,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0928,
+              "ci95": [
+                0.5815,
+                0.604
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v2": {
+              "kept": 10962,
+              "total": 21924,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4934,
+                0.5066
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 9334,
+              "total": 10962,
+              "preservation": 0.8515,
+              "majority_baseline": 0.6076,
+              "net_gain": 0.2438,
+              "ci95": [
+                0.8447,
+                0.858
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 39532,
+              "total": 56318,
+              "preservation": 0.7019,
+              "majority_baseline": 0.7095,
+              "net_gain": -0.0076,
+              "ci95": [
+                0.6982,
+                0.7057
+              ],
+              "verdict": "REFUTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                261,
+                261,
+                261,
+                261
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 2067,
+              "total": 7308,
+              "preservation": 0.2828,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0328,
+              "ci95": [
+                0.2726,
+                0.2933
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_v2": {
+              "kept": 5484,
+              "total": 21924,
+              "preservation": 0.2501,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0001,
+              "ci95": [
+                0.2444,
+                0.2559
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 2067,
+              "total": 7308,
+              "preservation": 0.2828,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0328,
+              "ci95": [
+                0.2726,
+                0.2933
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 5484,
+              "total": 21924,
+              "preservation": 0.2501,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0001,
+              "ci95": [
+                0.2444,
+                0.2559
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 6840,
+              "total": 10962,
+              "preservation": 0.624,
+              "majority_baseline": 0.3354,
+              "net_gain": 0.2885,
+              "ci95": [
+                0.6149,
+                0.633
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 15323,
+              "total": 56318,
+              "preservation": 0.2721,
+              "majority_baseline": 0.4326,
+              "net_gain": -0.1605,
+              "ci95": [
+                0.2684,
+                0.2758
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "DIAMETER": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                522,
+                522
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 5267,
+              "total": 7308,
+              "preservation": 0.7207,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2207,
+              "ci95": [
+                0.7103,
+                0.7309
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 15016,
+              "total": 21924,
+              "preservation": 0.6849,
+              "majority_baseline": 0.5,
+              "net_gain": 0.1849,
+              "ci95": [
+                0.6787,
+                0.691
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v1": {
+              "kept": 3654,
+              "total": 7308,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4885,
+                0.5115
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 10962,
+              "total": 21924,
+              "preservation": 0.5,
+              "majority_baseline": 0.5,
+              "net_gain": 0.0,
+              "ci95": [
+                0.4934,
+                0.5066
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 7919,
+              "total": 10962,
+              "preservation": 0.7224,
+              "majority_baseline": 0.5596,
+              "net_gain": 0.1628,
+              "ci95": [
+                0.7139,
+                0.7307
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 41229,
+              "total": 56318,
+              "preservation": 0.7321,
+              "majority_baseline": 0.6177,
+              "net_gain": 0.1144,
+              "ci95": [
+                0.7284,
+                0.7357
+              ],
+              "verdict": "SUPPORTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                261,
+                261,
+                261,
+                261
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 4115,
+              "total": 7308,
+              "preservation": 0.5631,
+              "majority_baseline": 0.25,
+              "net_gain": 0.3131,
+              "ci95": [
+                0.5517,
+                0.5744
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 10239,
+              "total": 21924,
+              "preservation": 0.467,
+              "majority_baseline": 0.25,
+              "net_gain": 0.217,
+              "ci95": [
+                0.4604,
+                0.4736
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 1827,
+              "total": 7308,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2402,
+                0.2601
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v2": {
+              "kept": 5481,
+              "total": 21924,
+              "preservation": 0.25,
+              "majority_baseline": 0.25,
+              "net_gain": 0.0,
+              "ci95": [
+                0.2443,
+                0.2558
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 5954,
+              "total": 10962,
+              "preservation": 0.5431,
+              "majority_baseline": 0.2842,
+              "net_gain": 0.259,
+              "ci95": [
+                0.5338,
+                0.5525
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 23351,
+              "total": 56318,
+              "preservation": 0.4146,
+              "majority_baseline": 0.3104,
+              "net_gain": 0.1042,
+              "ci95": [
+                0.4106,
+                0.4187
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        },
+        "TRANSITIVITY": {
+          "2": {
+            "K": 2,
+            "bits": 1.0,
+            "health": {
+              "effective_K": 2,
+              "cluster_sizes": [
+                522,
+                522
+              ],
+              "majority_baseline": 0.5,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 5877,
+              "total": 7308,
+              "preservation": 0.8042,
+              "majority_baseline": 0.5,
+              "net_gain": 0.3042,
+              "ci95": [
+                0.7949,
+                0.8131
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 16036,
+              "total": 21924,
+              "preservation": 0.7314,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2314,
+              "ci95": [
+                0.7255,
+                0.7373
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v1": {
+              "kept": 5877,
+              "total": 7308,
+              "preservation": 0.8042,
+              "majority_baseline": 0.5,
+              "net_gain": 0.3042,
+              "ci95": [
+                0.7949,
+                0.8131
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v2": {
+              "kept": 16036,
+              "total": 21924,
+              "preservation": 0.7314,
+              "majority_baseline": 0.5,
+              "net_gain": 0.2314,
+              "ci95": [
+                0.7255,
+                0.7373
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e1": {
+              "kept": 9399,
+              "total": 10962,
+              "preservation": 0.8574,
+              "majority_baseline": 0.57,
+              "net_gain": 0.2874,
+              "ci95": [
+                0.8507,
+                0.8638
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 43009,
+              "total": 56318,
+              "preservation": 0.7637,
+              "majority_baseline": 0.6418,
+              "net_gain": 0.1219,
+              "ci95": [
+                0.7602,
+                0.7672
+              ],
+              "verdict": "SUPPORTED"
+            }
+          },
+          "4": {
+            "K": 4,
+            "bits": 2.0,
+            "health": {
+              "effective_K": 4,
+              "cluster_sizes": [
+                261,
+                261,
+                261,
+                261
+              ],
+              "majority_baseline": 0.25,
+              "balanced": true
+            },
+            "del_v1": {
+              "kept": 4321,
+              "total": 7308,
+              "preservation": 0.5913,
+              "majority_baseline": 0.25,
+              "net_gain": 0.3413,
+              "ci95": [
+                0.58,
+                0.6025
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_v2": {
+              "kept": 10209,
+              "total": 21924,
+              "preservation": 0.4657,
+              "majority_baseline": 0.25,
+              "net_gain": 0.2157,
+              "ci95": [
+                0.4591,
+                0.4723
+              ],
+              "verdict": "REFUTED"
+            },
+            "iso_v1": {
+              "kept": 4321,
+              "total": 7308,
+              "preservation": 0.5913,
+              "majority_baseline": 0.25,
+              "net_gain": 0.3413,
+              "ci95": [
+                0.58,
+                0.6025
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "iso_v2": {
+              "kept": 10209,
+              "total": 21924,
+              "preservation": 0.4657,
+              "majority_baseline": 0.25,
+              "net_gain": 0.2157,
+              "ci95": [
+                0.4591,
+                0.4723
+              ],
+              "verdict": "REFUTED"
+            },
+            "del_e1": {
+              "kept": 6631,
+              "total": 10962,
+              "preservation": 0.6049,
+              "majority_baseline": 0.3053,
+              "net_gain": 0.2996,
+              "ci95": [
+                0.5957,
+                0.614
+              ],
+              "verdict": "SUPPORTED"
+            },
+            "del_e2": {
+              "kept": 25207,
+              "total": 56318,
+              "preservation": 0.4476,
+              "majority_baseline": 0.3709,
+              "net_gain": 0.0767,
+              "ci95": [
+                0.4435,
+                0.4517
+              ],
+              "verdict": "REFUTED"
+            }
+          }
+        }
+      },
+      "headline": {
+        "del_v1": {
+          "best_K4_preservation": 0.63,
+          "best_invariant": "FIEDLER",
+          "any_supported": true,
+          "best_K2_preservation": 0.8042
+        },
+        "del_v2": {
+          "best_K4_preservation": 0.4856,
+          "best_invariant": "FIEDLER",
+          "any_supported": false,
+          "best_K2_preservation": 0.7314
+        },
+        "iso_v1": {
+          "best_K4_preservation": 0.5913,
+          "best_invariant": "TRANSITIVITY",
+          "any_supported": true,
+          "best_K2_preservation": 0.8042
+        },
+        "iso_v2": {
+          "best_K4_preservation": 0.4657,
+          "best_invariant": "TRANSITIVITY",
+          "any_supported": false,
+          "best_K2_preservation": 0.7314
+        },
+        "del_e1": {
+          "best_K4_preservation": 0.7122,
+          "best_invariant": "SPECTRAL_RADIUS",
+          "any_supported": true,
+          "best_K2_preservation": 0.8834
+        },
+        "del_e2": {
+          "best_K4_preservation": 0.488,
+          "best_invariant": "SPECTRAL_RADIUS",
+          "any_supported": false,
+          "best_K2_preservation": 0.7915
+        }
+      }
+    }
+  }
+}

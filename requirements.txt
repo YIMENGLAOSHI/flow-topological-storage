@@ -1,0 +1,11 @@
+# flow-topological-storage — pinned dependencies for full reproduction
+# Tested on Python 3.13 / Windows. Install:  pip install -r requirements.txt
+#
+# NOTE: networkx 3.7 is REQUIRED (WL hash output changed in 3.5 due to an
+# upstream bugfix; results differ under older versions).
+numpy==2.5.5
+scipy==1.18.1
+networkx==3.7
+scikit-learn==1.10.0
+gudhi==3.13.0
+PyYAML==6.0.5

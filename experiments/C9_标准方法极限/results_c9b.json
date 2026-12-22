@@ -1,0 +1,173 @@
+{
+  "dataset": "graph_atlas n=5..7",
+  "graphs": 1231,
+  "queries": 20698,
+  "WL_exact_match": {
+    "vertex": {
+      "hits": 0,
+      "total": 8396,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0005
+      ]
+    },
+    "edge": {
+      "hits": 0,
+      "total": 12302,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0003
+      ]
+    }
+  },
+  "retrieval_spectral_degree": {
+    "hits": 10,
+    "total": 20698,
+    "top1": 0.0005,
+    "ci95": [
+      0.0003,
+      0.0009
+    ],
+    "chance": 0.0008
+  },
+  "retrieval_spectral_degree_vertex": {
+    "hits": 9,
+    "total": 8396,
+    "top1": 0.0011,
+    "ci95": [
+      0.0006,
+      0.002
+    ],
+    "chance": 0.0008
+  },
+  "retrieval_spectral_degree_edge": {
+    "hits": 1,
+    "total": 12302,
+    "top1": 0.0001,
+    "ci95": [
+      0.0,
+      0.0005
+    ],
+    "chance": 0.0008
+  },
+  "retrieval_TDA_ph": {
+    "hits": 16,
+    "total": 20698,
+    "top1": 0.0008,
+    "ci95": [
+      0.0005,
+      0.0013
+    ],
+    "chance": 0.0008
+  },
+  "retrieval_TDA_ph_vertex": {
+    "hits": 14,
+    "total": 8396,
+    "top1": 0.0017,
+    "ci95": [
+      0.001,
+      0.0028
+    ],
+    "chance": 0.0008
+  },
+  "retrieval_TDA_ph_edge": {
+    "hits": 2,
+    "total": 12302,
+    "top1": 0.0002,
+    "ci95": [
+      0.0,
+      0.0006
+    ],
+    "chance": 0.0008
+  },
+  "balanced_symbol_decode": {
+    "K2": {
+      "kept": 15886,
+      "total": 20698,
+      "preservation": 0.7675,
+      "majority_baseline": 0.5585,
+      "net_gain": 0.2091,
+      "ci95": [
+        0.7617,
+        0.7732
+      ],
+      "health_original": {
+        "effective_K": 2,
+        "cluster_sizes": [
+          616,
+          615
+        ],
+        "majority_baseline": 0.5004,
+        "balanced": true
+      }
+    },
+    "K2_vertex": {
+      "kept": 6406,
+      "total": 8396,
+      "preservation": 0.763,
+      "majority_baseline": 0.501,
+      "net_gain": 0.262,
+      "ci95": [
+        0.7538,
+        0.772
+      ]
+    },
+    "K2_edge": {
+      "kept": 9480,
+      "total": 12302,
+      "preservation": 0.7706,
+      "majority_baseline": 0.5977,
+      "net_gain": 0.1729,
+      "ci95": [
+        0.7631,
+        0.778
+      ]
+    },
+    "K4": {
+      "kept": 12879,
+      "total": 20698,
+      "preservation": 0.6222,
+      "majority_baseline": 0.2982,
+      "net_gain": 0.324,
+      "ci95": [
+        0.6156,
+        0.6288
+      ],
+      "health_original": {
+        "effective_K": 4,
+        "cluster_sizes": [
+          308,
+          308,
+          308,
+          307
+        ],
+        "majority_baseline": 0.2502,
+        "balanced": true
+      }
+    },
+    "K4_vertex": {
+      "kept": 5338,
+      "total": 8396,
+      "preservation": 0.6358,
+      "majority_baseline": 0.2511,
+      "net_gain": 0.3847,
+      "ci95": [
+        0.6254,
+        0.646
+      ]
+    },
+    "K4_edge": {
+      "kept": 7541,
+      "total": 12302,
+      "preservation": 0.613,
+      "majority_baseline": 0.3312,
+      "net_gain": 0.2818,
+      "ci95": [
+        0.6043,
+        0.6216
+      ]
+    }
+  }
+}

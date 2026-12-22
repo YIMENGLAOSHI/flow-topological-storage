@@ -1,0 +1,158 @@
+{
+  "dataset": "networkx graph_atlas n=4..7",
+  "counts": {
+    "4": 10,
+    "5": 33,
+    "6": 155,
+    "7": 1043
+  },
+  "methods": {
+    "WL_hash": {
+      "graphs": 1241,
+      "distinct_keys": 1211,
+      "graphs_in_collision": 60,
+      "collision_rate": 0.048348,
+      "verdict": "REFUTED",
+      "examples": [
+        [
+          "n6#94",
+          "n6#95"
+        ],
+        [
+          "n6#117",
+          "n6#119"
+        ],
+        [
+          "n6#141",
+          "n6#143"
+        ],
+        [
+          "n6#163",
+          "n6#164"
+        ],
+        [
+          "n7#256",
+          "n7#257"
+        ]
+      ]
+    },
+    "Laplacian_plus_degree": {
+      "graphs": 1241,
+      "distinct_keys": 1203,
+      "graphs_in_collision": 76,
+      "collision_rate": 0.061241,
+      "verdict": "REFUTED",
+      "examples": [
+        [
+          "n7#270",
+          "n7#273"
+        ],
+        [
+          "n7#312",
+          "n7#314"
+        ],
+        [
+          "n7#324",
+          "n7#331"
+        ],
+        [
+          "n7#329",
+          "n7#332"
+        ],
+        [
+          "n7#389",
+          "n7#394"
+        ]
+      ]
+    },
+    "TDA_persistent_homology": {
+      "graphs": 1241,
+      "distinct_keys": 42,
+      "graphs_in_collision": 1226,
+      "collision_rate": 0.987913,
+      "verdict": "REFUTED",
+      "examples": [
+        [
+          "n4#1",
+          "n4#2",
+          "n4#3"
+        ],
+        [
+          "n4#4",
+          "n4#5",
+          "n4#6",
+          "n4#8",
+          "n4#9"
+        ],
+        [
+          "n5#11",
+          "n5#12",
+          "n5#13"
+        ],
+        [
+          "n5#14",
+          "n5#15",
+          "n5#16",
+          "n5#17",
+          "n5#22",
+          "n5#23"
+        ],
+        [
+          "n5#19",
+          "n5#20",
+          "n5#21",
+          "n5#24",
+          "n5#25",
+          "n5#26"
+        ]
+      ]
+    },
+    "Fused_spectral_TDA": {
+      "graphs": 1241,
+      "distinct_keys": 1217,
+      "graphs_in_collision": 48,
+      "collision_rate": 0.038678,
+      "verdict": "REFUTED",
+      "examples": [
+        [
+          "n7#270",
+          "n7#273"
+        ],
+        [
+          "n7#312",
+          "n7#314"
+        ],
+        [
+          "n7#324",
+          "n7#331"
+        ],
+        [
+          "n7#329",
+          "n7#332"
+        ],
+        [
+          "n7#389",
+          "n7#394"
+        ]
+      ]
+    }
+  },
+  "per_n_WL": {
+    "4": {
+      "WL_distinct": 10,
+      "WL_total": 10
+    },
+    "5": {
+      "WL_distinct": 33,
+      "WL_total": 33
+    },
+    "6": {
+      "WL_distinct": 151,
+      "WL_total": 155
+    },
+    "7": {
+      "WL_distinct": 1017,
+      "WL_total": 1043
+    }
+  }
+}

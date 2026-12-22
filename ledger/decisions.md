@@ -26,3 +26,9 @@
 - 2026-12-22 · S8 · 产品定义二次修改：从「1 鲁棒比特/单元」降级为「流动拓扑唯一指纹 + 连接扰动下弱鲁棒编码」；协议升至 FTS-PROTO-0.2
 - 2026-12-22 · S8 · tools/fts.py 升 0.2：verify 输出 effective_K/majority_baseline/net_gain，退化码本判 DEGENERATE_CODEBOOK/FAIL；selftest 断言修正诊断
 - 2026-12-22 · S9 · 极限压测结论回流 research-os：C-001 降级 REFUTED、C-006 修正、C-007 PARTIALLY_REFUTED；新增码本健康度检查纪律
+- 2026-12-22 · C-9 · 标准方法极限：装 numpy/scipy/networkx/scikit-learn/gudhi，WL哈希+谱+持续同调+k-means++ 替换全部手搓不变量；数据换 networkx graph atlas 全 n≤7（1044@n=7）穷举
+- 2026-12-22 · C-9a · 唯一性：谱+度 n≤6 复现 0 碰撞（C-1 成立）；WL 4.8% 碰撞（正则图，文献已知）；TDA 98.8% 碰撞（只能作辅助特征）
+- 2026-12-22 · C-9b · 检索：20698 次删除查询 top-1≈随机、WL 精确匹配 0%——检索级产品再次否决；但符号级解码 K2=0.763/K4=0.636 与 C-9c 一致
+- 2026-12-22 · C-9c · **推翻 C-006「1 比特天花板」**：FIEDLER λ₂ K4 删1顶点 0.6300（净增益 +0.38）、TRANSITIVITY 0.5913，n=6/7 同型；29% 丢失下 2 比特仍失败（0.4856）、1 比特成立（0.7314）。天花板系 C-7 MOM 力矩向量伪影
+- 2026-12-22 · 产品定义升级 0.3：2 比特/单元（≤14% 丢失）+ 降级 1 比特（≤33%），主载体 λ₂；协议 FTS-PROTO-0.3
+- 2026-12-22 · 复现打包：requirements.txt 锁版本（networkx==3.7 必需）+ run_all.py 13 步一键复现 + REPRODUCE.md 校验点

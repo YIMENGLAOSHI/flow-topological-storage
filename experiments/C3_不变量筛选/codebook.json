@@ -3599,7 +3599,7 @@
     "apparatus_valid": true,
     "claim": "1 比特为本图族/扰动模型下的实际上限",
     "scope": "n=6, 156 unlabelled graphs, isolate-vertex perturbation only",
-    "seconds": 14.15
+    "seconds": 13.89
   },
   "generated_by": "c3_invariants.py (C-3, preregistered)"
 }
