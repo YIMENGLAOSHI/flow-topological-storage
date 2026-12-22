@@ -1,0 +1,274 @@
+{
+  "experiment": "C-6",
+  "hypothesis": "C-007",
+  "seed": 20261222,
+  "n": 6,
+  "weights": [
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    4.0
+  ],
+  "codebook": "BALANCED_QUANTILE",
+  "conditions": [
+    {
+      "condition": "vertex_1",
+      "invariants": {
+        "WLAM2": {
+          "K2": {
+            "K": 2,
+            "preservation": 0.6346,
+            "ci95": [
+              0.6033,
+              0.6649
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1346,
+            "p_vs_majority": 0.0,
+            "kept": 594,
+            "total": 936
+          },
+          "K4": {
+            "K": 4,
+            "preservation": 0.3162,
+            "ci95": [
+              0.2873,
+              0.3467
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0662,
+            "p_vs_majority": 3e-06,
+            "kept": 296,
+            "total": 936
+          }
+        },
+        "WMOM": {
+          "K2": {
+            "K": 2,
+            "preservation": 0.5246,
+            "ci95": [
+              0.4925,
+              0.5564
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0246,
+            "p_vs_majority": 0.132695,
+            "kept": 491,
+            "total": 936
+          },
+          "K4": {
+            "K": 4,
+            "preservation": 0.5524,
+            "ci95": [
+              0.5203,
+              0.5839
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.3024,
+            "p_vs_majority": 0.0,
+            "kept": 517,
+            "total": 936
+          }
+        },
+        "WEFF": {
+          "K2": {
+            "K": 2,
+            "preservation": 0.5128,
+            "ci95": [
+              0.4808,
+              0.5447
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0128,
+            "p_vs_majority": 0.432768,
+            "kept": 480,
+            "total": 936
+          },
+          "K4": {
+            "K": 4,
+            "preservation": 0.2628,
+            "ci95": [
+              0.2356,
+              0.2919
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0128,
+            "p_vs_majority": 0.36503,
+            "kept": 246,
+            "total": 936
+          }
+        }
+      }
+    },
+    {
+      "condition": "vertex_2",
+      "invariants": {
+        "WLAM2": {
+          "K2": {
+            "K": 2,
+            "preservation": 0.5,
+            "ci95": [
+              0.4798,
+              0.5202
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0,
+            "p_vs_majority": 1.0,
+            "kept": 1170,
+            "total": 2340
+          },
+          "K4": {
+            "K": 4,
+            "preservation": 0.25,
+            "ci95": [
+              0.2329,
+              0.2679
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0,
+            "p_vs_majority": 1.0,
+            "kept": 585,
+            "total": 2340
+          }
+        },
+        "WMOM": {
+          "K2": {
+            "K": 2,
+            "preservation": 0.4795,
+            "ci95": [
+              0.4593,
+              0.4997
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0205,
+            "p_vs_majority": 0.047194,
+            "kept": 1122,
+            "total": 2340
+          },
+          "K4": {
+            "K": 4,
+            "preservation": 0.3838,
+            "ci95": [
+              0.3643,
+              0.4036
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1338,
+            "p_vs_majority": 0.0,
+            "kept": 898,
+            "total": 2340
+          }
+        },
+        "WEFF": {
+          "K2": {
+            "K": 2,
+            "preservation": 0.5385,
+            "ci95": [
+              0.5182,
+              0.5586
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0385,
+            "p_vs_majority": 0.000198,
+            "kept": 1260,
+            "total": 2340
+          },
+          "K4": {
+            "K": 4,
+            "preservation": 0.2885,
+            "ci95": [
+              0.2705,
+              0.3072
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0385,
+            "p_vs_majority": 1.7e-05,
+            "kept": 675,
+            "total": 2340
+          }
+        }
+      }
+    }
+  ],
+  "verdict": {
+    "H_C007_supported": true,
+    "best_K4_preservation": 0.5524,
+    "claim": "加权把 2 比特推过 50%",
+    "authorised_extrapolation": "权重为固定网格随机分配、写入端已知；不等于真实 Rydberg 相互作用的 1/r^6 权重"
+  }
+}

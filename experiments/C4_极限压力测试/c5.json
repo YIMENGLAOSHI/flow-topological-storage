@@ -1,0 +1,3449 @@
+{
+  "experiment": "C-5",
+  "seed": 20261222,
+  "n": 6,
+  "reps": 156,
+  "conditions": [
+    {
+      "type": "vertex_1",
+      "perturbations_per_graph": 6,
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 930,
+            "total": 936,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9861,
+              0.9971
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 593,
+            "total": 936,
+            "preservation": 0.6335,
+            "ci95": [
+              0.6022,
+              0.6638
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.0972,
+            "null_rate": 0.25,
+            "z_vs_majority": -6.7058,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 930,
+            "total": 936,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9861,
+              0.9971
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 373,
+            "total": 936,
+            "preservation": 0.3985,
+            "ci95": [
+              0.3676,
+              0.4302
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              63,
+              55,
+              37,
+              1
+            ],
+            "majority_baseline": 0.4038,
+            "net_gain": -0.0053,
+            "null_rate": 0.25,
+            "z_vs_majority": -0.3331,
+            "p_vs_majority": 0.739076,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 1.0
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 575,
+            "total": 936,
+            "preservation": 0.6143,
+            "ci95": [
+              0.5827,
+              0.645
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": -0.2318,
+            "null_rate": 0.5,
+            "z_vs_majority": -19.6587,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 575,
+            "total": 936,
+            "preservation": 0.6143,
+            "ci95": [
+              0.5827,
+              0.645
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": -0.2318,
+            "null_rate": 0.25,
+            "z_vs_majority": -19.6587,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 312,
+            "total": 936,
+            "preservation": 0.3333,
+            "ci95": [
+              0.3039,
+              0.3642
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              104,
+              52
+            ],
+            "majority_baseline": 0.6667,
+            "net_gain": -0.3333,
+            "null_rate": 0.5,
+            "z_vs_majority": -21.6333,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 265,
+            "total": 936,
+            "preservation": 0.2831,
+            "ci95": [
+              0.2552,
+              0.3128
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              58,
+              44,
+              36,
+              18
+            ],
+            "majority_baseline": 0.3718,
+            "net_gain": -0.0887,
+            "null_rate": 0.25,
+            "z_vs_majority": -5.6136,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.019282,
+            "p_bonferroni": 0.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 858,
+            "total": 936,
+            "preservation": 0.9167,
+            "ci95": [
+              0.8972,
+              0.9327
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              151,
+              5
+            ],
+            "majority_baseline": 0.9679,
+            "net_gain": -0.0513,
+            "null_rate": 0.5,
+            "z_vs_majority": -8.9075,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 90,
+            "total": 936,
+            "preservation": 0.0962,
+            "ci95": [
+              0.0789,
+              0.1167
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              112,
+              30,
+              12,
+              2
+            ],
+            "majority_baseline": 0.7179,
+            "net_gain": -0.6218,
+            "null_rate": 0.25,
+            "z_vs_majority": -42.2741,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 930,
+            "total": 936,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9861,
+              0.9971
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 593,
+            "total": 936,
+            "preservation": 0.6335,
+            "ci95": [
+              0.6022,
+              0.6638
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.0972,
+            "null_rate": 0.25,
+            "z_vs_majority": -6.7058,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        }
+      },
+      "K2_COMB": {
+        "K": 2,
+        "bits": 1.0,
+        "kept": 930,
+        "total": 936,
+        "preservation": 0.9936,
+        "ci95": [
+          0.9861,
+          0.9971
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          155,
+          1
+        ],
+        "majority_baseline": 0.9936,
+        "net_gain": 0.0,
+        "null_rate": 0.5,
+        "z_vs_majority": 0.0,
+        "p_vs_majority": 1.0,
+        "p_vs_null_uniform": 0.0
+      },
+      "K4_COMB": {
+        "K": 4,
+        "bits": 2.0,
+        "kept": 593,
+        "total": 936,
+        "preservation": 0.6335,
+        "ci95": [
+          0.6022,
+          0.6638
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          114,
+          38,
+          3,
+          1
+        ],
+        "majority_baseline": 0.7308,
+        "net_gain": -0.0972,
+        "null_rate": 0.25,
+        "z_vs_majority": -6.7058,
+        "p_vs_majority": 0.0,
+        "p_vs_null_uniform": 0.0,
+        "p_bonferroni": 0.0
+      }
+    },
+    {
+      "type": "vertex_2",
+      "perturbations_per_graph": 15,
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 2265,
+            "total": 2340,
+            "preservation": 0.9679,
+            "ci95": [
+              0.96,
+              0.9744
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": -0.0256,
+            "null_rate": 0.5,
+            "z_vs_majority": -15.5418,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 365,
+            "total": 2340,
+            "preservation": 0.156,
+            "ci95": [
+              0.1418,
+              0.1712
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.5748,
+            "null_rate": 0.25,
+            "z_vs_majority": -62.6847,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 2265,
+            "total": 2340,
+            "preservation": 0.9679,
+            "ci95": [
+              0.96,
+              0.9744
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": -0.0256,
+            "null_rate": 0.5,
+            "z_vs_majority": -15.5418,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 623,
+            "total": 2340,
+            "preservation": 0.2662,
+            "ci95": [
+              0.2487,
+              0.2845
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              63,
+              55,
+              37,
+              1
+            ],
+            "majority_baseline": 0.4038,
+            "net_gain": -0.1376,
+            "null_rate": 0.25,
+            "z_vs_majority": -13.5663,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.069653,
+            "p_bonferroni": 0.0
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 360,
+            "total": 2340,
+            "preservation": 0.1538,
+            "ci95": [
+              0.1398,
+              0.169
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": -0.6923,
+            "null_rate": 0.5,
+            "z_vs_majority": -92.8195,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 360,
+            "total": 2340,
+            "preservation": 0.1538,
+            "ci95": [
+              0.1398,
+              0.169
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": -0.6923,
+            "null_rate": 0.25,
+            "z_vs_majority": -92.8195,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 780,
+            "total": 2340,
+            "preservation": 0.3333,
+            "ci95": [
+              0.3145,
+              0.3527
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              104,
+              52
+            ],
+            "majority_baseline": 0.6667,
+            "net_gain": -0.3333,
+            "null_rate": 0.5,
+            "z_vs_majority": -34.2053,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 660,
+            "total": 2340,
+            "preservation": 0.2821,
+            "ci95": [
+              0.2642,
+              0.3006
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              58,
+              44,
+              36,
+              18
+            ],
+            "majority_baseline": 0.3718,
+            "net_gain": -0.0897,
+            "null_rate": 0.25,
+            "z_vs_majority": -8.9827,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.000343,
+            "p_bonferroni": 0.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 1402,
+            "total": 2340,
+            "preservation": 0.5991,
+            "ci95": [
+              0.5791,
+              0.6188
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              151,
+              5
+            ],
+            "majority_baseline": 0.9679,
+            "net_gain": -0.3688,
+            "null_rate": 0.5,
+            "z_vs_majority": -101.2871,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 97,
+            "total": 2340,
+            "preservation": 0.0415,
+            "ci95": [
+              0.0341,
+              0.0503
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              112,
+              30,
+              12,
+              2
+            ],
+            "majority_baseline": 0.7179,
+            "net_gain": -0.6765,
+            "null_rate": 0.25,
+            "z_vs_majority": -72.7214,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 2265,
+            "total": 2340,
+            "preservation": 0.9679,
+            "ci95": [
+              0.96,
+              0.9744
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": -0.0256,
+            "null_rate": 0.5,
+            "z_vs_majority": -15.5418,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 365,
+            "total": 2340,
+            "preservation": 0.156,
+            "ci95": [
+              0.1418,
+              0.1712
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.5748,
+            "null_rate": 0.25,
+            "z_vs_majority": -62.6847,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        }
+      },
+      "K2_COMB": {
+        "K": 2,
+        "bits": 1.0,
+        "kept": 2265,
+        "total": 2340,
+        "preservation": 0.9679,
+        "ci95": [
+          0.96,
+          0.9744
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          155,
+          1
+        ],
+        "majority_baseline": 0.9936,
+        "net_gain": -0.0256,
+        "null_rate": 0.5,
+        "z_vs_majority": -15.5418,
+        "p_vs_majority": 0.0,
+        "p_vs_null_uniform": 0.0
+      },
+      "K4_COMB": {
+        "K": 4,
+        "bits": 2.0,
+        "kept": 365,
+        "total": 2340,
+        "preservation": 0.156,
+        "ci95": [
+          0.1418,
+          0.1712
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          114,
+          38,
+          3,
+          1
+        ],
+        "majority_baseline": 0.7308,
+        "net_gain": -0.5748,
+        "null_rate": 0.25,
+        "z_vs_majority": -62.6847,
+        "p_vs_majority": 0.0,
+        "p_vs_null_uniform": 0.0,
+        "p_bonferroni": 0.0
+      }
+    },
+    {
+      "type": "edge_delete_1",
+      "perturbations_per_graph": 1,
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 155,
+            "total": 156,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9646,
+              0.9989
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 135,
+            "total": 156,
+            "preservation": 0.8654,
+            "ci95": [
+              0.803,
+              0.9102
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": 0.1346,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.7906,
+            "p_vs_majority": 0.00015,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0009
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 155,
+            "total": 156,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9646,
+              0.9989
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 106,
+            "total": 156,
+            "preservation": 0.6795,
+            "ci95": [
+              0.6027,
+              0.7476
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              63,
+              55,
+              37,
+              1
+            ],
+            "majority_baseline": 0.4038,
+            "net_gain": 0.2756,
+            "null_rate": 0.25,
+            "z_vs_majority": 7.0165,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 139,
+            "total": 156,
+            "preservation": 0.891,
+            "ci95": [
+              0.8324,
+              0.9308
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.0449,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.5533,
+            "p_vs_majority": 0.120341,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 139,
+            "total": 156,
+            "preservation": 0.891,
+            "ci95": [
+              0.8324,
+              0.9308
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.0449,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.5533,
+            "p_vs_majority": 0.120341,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.722046
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 135,
+            "total": 156,
+            "preservation": 0.8654,
+            "ci95": [
+              0.803,
+              0.9102
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              104,
+              52
+            ],
+            "majority_baseline": 0.6667,
+            "net_gain": 0.1987,
+            "null_rate": 0.5,
+            "z_vs_majority": 5.2651,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 107,
+            "total": 156,
+            "preservation": 0.6859,
+            "ci95": [
+              0.6093,
+              0.7535
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              58,
+              44,
+              36,
+              18
+            ],
+            "majority_baseline": 0.3718,
+            "net_gain": 0.3141,
+            "null_rate": 0.25,
+            "z_vs_majority": 8.1177,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 152,
+            "total": 156,
+            "preservation": 0.9744,
+            "ci95": [
+              0.9359,
+              0.99
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              151,
+              5
+            ],
+            "majority_baseline": 0.9679,
+            "net_gain": 0.0064,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.4546,
+            "p_vs_majority": 0.649428,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 131,
+            "total": 156,
+            "preservation": 0.8397,
+            "ci95": [
+              0.7741,
+              0.889
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              112,
+              30,
+              12,
+              2
+            ],
+            "majority_baseline": 0.7179,
+            "net_gain": 0.1218,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.3805,
+            "p_vs_majority": 0.000724,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.004344
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 155,
+            "total": 156,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9646,
+              0.9989
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 135,
+            "total": 156,
+            "preservation": 0.8654,
+            "ci95": [
+              0.803,
+              0.9102
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": 0.1346,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.7906,
+            "p_vs_majority": 0.00015,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0009
+          }
+        }
+      },
+      "K2_COMB": {
+        "K": 2,
+        "bits": 1.0,
+        "kept": 155,
+        "total": 156,
+        "preservation": 0.9936,
+        "ci95": [
+          0.9646,
+          0.9989
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          155,
+          1
+        ],
+        "majority_baseline": 0.9936,
+        "net_gain": 0.0,
+        "null_rate": 0.5,
+        "z_vs_majority": 0.0,
+        "p_vs_majority": 1.0,
+        "p_vs_null_uniform": 0.0
+      },
+      "K4_COMB": {
+        "K": 4,
+        "bits": 2.0,
+        "kept": 135,
+        "total": 156,
+        "preservation": 0.8654,
+        "ci95": [
+          0.803,
+          0.9102
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          114,
+          38,
+          3,
+          1
+        ],
+        "majority_baseline": 0.7308,
+        "net_gain": 0.1346,
+        "null_rate": 0.25,
+        "z_vs_majority": 3.7906,
+        "p_vs_majority": 0.00015,
+        "p_vs_null_uniform": 0.0,
+        "p_bonferroni": 0.0009
+      }
+    },
+    {
+      "type": "edge_delete_2",
+      "perturbations_per_graph": 1,
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 153,
+            "total": 156,
+            "preservation": 0.9808,
+            "ci95": [
+              0.945,
+              0.9934
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": -0.0128,
+            "null_rate": 0.5,
+            "z_vs_majority": -2.0064,
+            "p_vs_majority": 0.044809,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 99,
+            "total": 156,
+            "preservation": 0.6346,
+            "ci95": [
+              0.5567,
+              0.7061
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.0962,
+            "null_rate": 0.25,
+            "z_vs_majority": -2.7076,
+            "p_vs_majority": 0.006778,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.040668
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 153,
+            "total": 156,
+            "preservation": 0.9808,
+            "ci95": [
+              0.945,
+              0.9934
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": -0.0128,
+            "null_rate": 0.5,
+            "z_vs_majority": -2.0064,
+            "p_vs_majority": 0.044809,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 77,
+            "total": 156,
+            "preservation": 0.4936,
+            "ci95": [
+              0.4162,
+              0.5713
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              63,
+              55,
+              37,
+              1
+            ],
+            "majority_baseline": 0.4038,
+            "net_gain": 0.0897,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.2844,
+            "p_vs_majority": 0.022346,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.134076
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 126,
+            "total": 156,
+            "preservation": 0.8077,
+            "ci95": [
+              0.7388,
+              0.8618
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": -0.0385,
+            "null_rate": 0.5,
+            "z_vs_majority": -1.3314,
+            "p_vs_majority": 0.183045,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 126,
+            "total": 156,
+            "preservation": 0.8077,
+            "ci95": [
+              0.7388,
+              0.8618
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": -0.0385,
+            "null_rate": 0.25,
+            "z_vs_majority": -1.3314,
+            "p_vs_majority": 0.183045,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 1.0
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 106,
+            "total": 156,
+            "preservation": 0.6795,
+            "ci95": [
+              0.6027,
+              0.7476
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              104,
+              52
+            ],
+            "majority_baseline": 0.6667,
+            "net_gain": 0.0128,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.3397,
+            "p_vs_majority": 0.734095,
+            "p_vs_null_uniform": 7e-06
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 67,
+            "total": 156,
+            "preservation": 0.4295,
+            "ci95": [
+              0.3544,
+              0.5079
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              58,
+              44,
+              36,
+              18
+            ],
+            "majority_baseline": 0.3718,
+            "net_gain": 0.0577,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.491,
+            "p_vs_majority": 0.135961,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.815766
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 143,
+            "total": 156,
+            "preservation": 0.9167,
+            "ci95": [
+              0.8627,
+              0.9507
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              151,
+              5
+            ],
+            "majority_baseline": 0.9679,
+            "net_gain": -0.0513,
+            "null_rate": 0.5,
+            "z_vs_majority": -3.6365,
+            "p_vs_majority": 0.000276,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 86,
+            "total": 156,
+            "preservation": 0.5513,
+            "ci95": [
+              0.4729,
+              0.6272
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              112,
+              30,
+              12,
+              2
+            ],
+            "majority_baseline": 0.7179,
+            "net_gain": -0.1667,
+            "null_rate": 0.25,
+            "z_vs_majority": -4.6259,
+            "p_vs_majority": 4e-06,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 2.4e-05
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 153,
+            "total": 156,
+            "preservation": 0.9808,
+            "ci95": [
+              0.945,
+              0.9934
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": -0.0128,
+            "null_rate": 0.5,
+            "z_vs_majority": -2.0064,
+            "p_vs_majority": 0.044809,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 99,
+            "total": 156,
+            "preservation": 0.6346,
+            "ci95": [
+              0.5567,
+              0.7061
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.0962,
+            "null_rate": 0.25,
+            "z_vs_majority": -2.7076,
+            "p_vs_majority": 0.006778,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.040668
+          }
+        }
+      },
+      "K2_COMB": {
+        "K": 2,
+        "bits": 1.0,
+        "kept": 153,
+        "total": 156,
+        "preservation": 0.9808,
+        "ci95": [
+          0.945,
+          0.9934
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          155,
+          1
+        ],
+        "majority_baseline": 0.9936,
+        "net_gain": -0.0128,
+        "null_rate": 0.5,
+        "z_vs_majority": -2.0064,
+        "p_vs_majority": 0.044809,
+        "p_vs_null_uniform": 0.0
+      },
+      "K4_COMB": {
+        "K": 4,
+        "bits": 2.0,
+        "kept": 99,
+        "total": 156,
+        "preservation": 0.6346,
+        "ci95": [
+          0.5567,
+          0.7061
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          114,
+          38,
+          3,
+          1
+        ],
+        "majority_baseline": 0.7308,
+        "net_gain": -0.0962,
+        "null_rate": 0.25,
+        "z_vs_majority": -2.7076,
+        "p_vs_majority": 0.006778,
+        "p_vs_null_uniform": 0.0,
+        "p_bonferroni": 0.040668
+      }
+    },
+    {
+      "type": "edge_add_1",
+      "perturbations_per_graph": 1,
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 155,
+            "total": 156,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9646,
+              0.9989
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 134,
+            "total": 156,
+            "preservation": 0.859,
+            "ci95": [
+              0.7957,
+              0.905
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": 0.1282,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.6101,
+            "p_vs_majority": 0.000306,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.001836
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 155,
+            "total": 156,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9646,
+              0.9989
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 114,
+            "total": 156,
+            "preservation": 0.7308,
+            "ci95": [
+              0.6562,
+              0.7942
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              63,
+              55,
+              37,
+              1
+            ],
+            "majority_baseline": 0.4038,
+            "net_gain": 0.3269,
+            "null_rate": 0.25,
+            "z_vs_majority": 8.3219,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 135,
+            "total": 156,
+            "preservation": 0.8654,
+            "ci95": [
+              0.803,
+              0.9102
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.0192,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.6657,
+            "p_vs_majority": 0.505591,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 135,
+            "total": 156,
+            "preservation": 0.8654,
+            "ci95": [
+              0.803,
+              0.9102
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.0192,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.6657,
+            "p_vs_majority": 0.505591,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 1.0
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 136,
+            "total": 156,
+            "preservation": 0.8718,
+            "ci95": [
+              0.8103,
+              0.9155
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              104,
+              52
+            ],
+            "majority_baseline": 0.6667,
+            "net_gain": 0.2051,
+            "null_rate": 0.5,
+            "z_vs_majority": 5.4349,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 106,
+            "total": 156,
+            "preservation": 0.6795,
+            "ci95": [
+              0.6027,
+              0.7476
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              58,
+              44,
+              36,
+              18
+            ],
+            "majority_baseline": 0.3718,
+            "net_gain": 0.3077,
+            "null_rate": 0.25,
+            "z_vs_majority": 7.952,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 154,
+            "total": 156,
+            "preservation": 0.9872,
+            "ci95": [
+              0.9545,
+              0.9965
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              151,
+              5
+            ],
+            "majority_baseline": 0.9679,
+            "net_gain": 0.0192,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.3637,
+            "p_vs_majority": 0.172671,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 125,
+            "total": 156,
+            "preservation": 0.8013,
+            "ci95": [
+              0.7318,
+              0.8563
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              112,
+              30,
+              12,
+              2
+            ],
+            "majority_baseline": 0.7179,
+            "net_gain": 0.0833,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.313,
+            "p_vs_majority": 0.020724,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.124344
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 155,
+            "total": 156,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9646,
+              0.9989
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 134,
+            "total": 156,
+            "preservation": 0.859,
+            "ci95": [
+              0.7957,
+              0.905
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": 0.1282,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.6101,
+            "p_vs_majority": 0.000306,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.001836
+          }
+        }
+      },
+      "K2_COMB": {
+        "K": 2,
+        "bits": 1.0,
+        "kept": 155,
+        "total": 156,
+        "preservation": 0.9936,
+        "ci95": [
+          0.9646,
+          0.9989
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          155,
+          1
+        ],
+        "majority_baseline": 0.9936,
+        "net_gain": 0.0,
+        "null_rate": 0.5,
+        "z_vs_majority": 0.0,
+        "p_vs_majority": 1.0,
+        "p_vs_null_uniform": 0.0
+      },
+      "K4_COMB": {
+        "K": 4,
+        "bits": 2.0,
+        "kept": 134,
+        "total": 156,
+        "preservation": 0.859,
+        "ci95": [
+          0.7957,
+          0.905
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          114,
+          38,
+          3,
+          1
+        ],
+        "majority_baseline": 0.7308,
+        "net_gain": 0.1282,
+        "null_rate": 0.25,
+        "z_vs_majority": 3.6101,
+        "p_vs_majority": 0.000306,
+        "p_vs_null_uniform": 0.0,
+        "p_bonferroni": 0.001836
+      }
+    },
+    {
+      "type": "edge_add_2",
+      "perturbations_per_graph": 1,
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 155,
+            "total": 156,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9646,
+              0.9989
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 125,
+            "total": 156,
+            "preservation": 0.8013,
+            "ci95": [
+              0.7318,
+              0.8563
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": 0.0705,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.9855,
+            "p_vs_majority": 0.047085,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.28251
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 155,
+            "total": 156,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9646,
+              0.9989
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 96,
+            "total": 156,
+            "preservation": 0.6154,
+            "ci95": [
+              0.5371,
+              0.6881
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              63,
+              55,
+              37,
+              1
+            ],
+            "majority_baseline": 0.4038,
+            "net_gain": 0.2115,
+            "null_rate": 0.25,
+            "z_vs_majority": 5.3847,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.0
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 133,
+            "total": 156,
+            "preservation": 0.8526,
+            "ci95": [
+              0.7885,
+              0.8997
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.0064,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.2219,
+            "p_vs_majority": 0.824387,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 133,
+            "total": 156,
+            "preservation": 0.8526,
+            "ci95": [
+              0.7885,
+              0.8997
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.0064,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.2219,
+            "p_vs_majority": 0.824387,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 1.0
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 119,
+            "total": 156,
+            "preservation": 0.7628,
+            "ci95": [
+              0.6903,
+              0.8227
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              104,
+              52
+            ],
+            "majority_baseline": 0.6667,
+            "net_gain": 0.0962,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.5476,
+            "p_vs_majority": 0.010846,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 53,
+            "total": 156,
+            "preservation": 0.3397,
+            "ci95": [
+              0.2701,
+              0.4171
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              58,
+              44,
+              36,
+              18
+            ],
+            "majority_baseline": 0.3718,
+            "net_gain": -0.0321,
+            "null_rate": 0.25,
+            "z_vs_majority": -0.8283,
+            "p_vs_majority": 0.407482,
+            "p_vs_null_uniform": 0.009637,
+            "p_bonferroni": 1.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 152,
+            "total": 156,
+            "preservation": 0.9744,
+            "ci95": [
+              0.9359,
+              0.99
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              151,
+              5
+            ],
+            "majority_baseline": 0.9679,
+            "net_gain": 0.0064,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.4546,
+            "p_vs_majority": 0.649428,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 115,
+            "total": 156,
+            "preservation": 0.7372,
+            "ci95": [
+              0.663,
+              0.8
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              112,
+              30,
+              12,
+              2
+            ],
+            "majority_baseline": 0.7179,
+            "net_gain": 0.0192,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.5338,
+            "p_vs_majority": 0.593506,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 1.0
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 155,
+            "total": 156,
+            "preservation": 0.9936,
+            "ci95": [
+              0.9646,
+              0.9989
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 125,
+            "total": 156,
+            "preservation": 0.8013,
+            "ci95": [
+              0.7318,
+              0.8563
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": 0.0705,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.9855,
+            "p_vs_majority": 0.047085,
+            "p_vs_null_uniform": 0.0,
+            "p_bonferroni": 0.28251
+          }
+        }
+      },
+      "K2_COMB": {
+        "K": 2,
+        "bits": 1.0,
+        "kept": 155,
+        "total": 156,
+        "preservation": 0.9936,
+        "ci95": [
+          0.9646,
+          0.9989
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          155,
+          1
+        ],
+        "majority_baseline": 0.9936,
+        "net_gain": 0.0,
+        "null_rate": 0.5,
+        "z_vs_majority": 0.0,
+        "p_vs_majority": 1.0,
+        "p_vs_null_uniform": 0.0
+      },
+      "K4_COMB": {
+        "K": 4,
+        "bits": 2.0,
+        "kept": 125,
+        "total": 156,
+        "preservation": 0.8013,
+        "ci95": [
+          0.7318,
+          0.8563
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          114,
+          38,
+          3,
+          1
+        ],
+        "majority_baseline": 0.7308,
+        "net_gain": 0.0705,
+        "null_rate": 0.25,
+        "z_vs_majority": 1.9855,
+        "p_vs_majority": 0.047085,
+        "p_vs_null_uniform": 0.0,
+        "p_bonferroni": 0.28251
+      }
+    },
+    {
+      "type": "feature_noise_0.05",
+      "perturbations_per_graph": 1,
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0064,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.0032,
+            "p_vs_majority": 0.315754,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 127,
+            "total": 156,
+            "preservation": 0.8141,
+            "ci95": [
+              0.7458,
+              0.8673
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": 0.0833,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.3465,
+            "p_vs_majority": 0.018948,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0064,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.0032,
+            "p_vs_majority": 0.315754,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 136,
+            "total": 156,
+            "preservation": 0.8718,
+            "ci95": [
+              0.8103,
+              0.9155
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              63,
+              55,
+              37,
+              1
+            ],
+            "majority_baseline": 0.4038,
+            "net_gain": 0.4679,
+            "null_rate": 0.25,
+            "z_vs_majority": 11.9117,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.1538,
+            "null_rate": 0.5,
+            "z_vs_majority": 5.3258,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.1538,
+            "null_rate": 0.25,
+            "z_vs_majority": 5.3258,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 148,
+            "total": 156,
+            "preservation": 0.9487,
+            "ci95": [
+              0.9021,
+              0.9738
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              104,
+              52
+            ],
+            "majority_baseline": 0.6667,
+            "net_gain": 0.2821,
+            "null_rate": 0.5,
+            "z_vs_majority": 7.473,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 132,
+            "total": 156,
+            "preservation": 0.8462,
+            "ci95": [
+              0.7813,
+              0.8944
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              58,
+              44,
+              36,
+              18
+            ],
+            "majority_baseline": 0.3718,
+            "net_gain": 0.4744,
+            "null_rate": 0.25,
+            "z_vs_majority": 12.2593,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              151,
+              5
+            ],
+            "majority_baseline": 0.9679,
+            "net_gain": 0.0321,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.2728,
+            "p_vs_majority": 0.023039,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 143,
+            "total": 156,
+            "preservation": 0.9167,
+            "ci95": [
+              0.8627,
+              0.9507
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              112,
+              30,
+              12,
+              2
+            ],
+            "majority_baseline": 0.7179,
+            "net_gain": 0.1987,
+            "null_rate": 0.25,
+            "z_vs_majority": 5.5155,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0064,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.0032,
+            "p_vs_majority": 0.315754,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 127,
+            "total": 156,
+            "preservation": 0.8141,
+            "ci95": [
+              0.7458,
+              0.8673
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": 0.0833,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.3465,
+            "p_vs_majority": 0.018948,
+            "p_vs_null_uniform": 0.0
+          }
+        }
+      },
+      "K2_COMB": {
+        "K": 2,
+        "bits": 1.0,
+        "kept": 156,
+        "total": 156,
+        "preservation": 1.0,
+        "ci95": [
+          0.976,
+          1.0
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          155,
+          1
+        ],
+        "majority_baseline": 0.9936,
+        "net_gain": 0.0064,
+        "null_rate": 0.5,
+        "z_vs_majority": 1.0032,
+        "p_vs_majority": 0.315754,
+        "p_vs_null_uniform": 0.0
+      },
+      "K4_COMB": {
+        "K": 4,
+        "bits": 2.0,
+        "kept": 127,
+        "total": 156,
+        "preservation": 0.8141,
+        "ci95": [
+          0.7458,
+          0.8673
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          114,
+          38,
+          3,
+          1
+        ],
+        "majority_baseline": 0.7308,
+        "net_gain": 0.0833,
+        "null_rate": 0.25,
+        "z_vs_majority": 2.3465,
+        "p_vs_majority": 0.018948,
+        "p_vs_null_uniform": 0.0
+      }
+    },
+    {
+      "type": "feature_noise_0.10",
+      "perturbations_per_graph": 1,
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0064,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.0032,
+            "p_vs_majority": 0.315754,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 110,
+            "total": 156,
+            "preservation": 0.7051,
+            "ci95": [
+              0.6293,
+              0.7711
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.0256,
+            "null_rate": 0.25,
+            "z_vs_majority": -0.722,
+            "p_vs_majority": 0.470286,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0064,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.0032,
+            "p_vs_majority": 0.315754,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 127,
+            "total": 156,
+            "preservation": 0.8141,
+            "ci95": [
+              0.7458,
+              0.8673
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              63,
+              55,
+              37,
+              1
+            ],
+            "majority_baseline": 0.4038,
+            "net_gain": 0.4103,
+            "null_rate": 0.25,
+            "z_vs_majority": 10.4431,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.1538,
+            "null_rate": 0.5,
+            "z_vs_majority": 5.3258,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.1538,
+            "null_rate": 0.25,
+            "z_vs_majority": 5.3258,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 139,
+            "total": 156,
+            "preservation": 0.891,
+            "ci95": [
+              0.8324,
+              0.9308
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              104,
+              52
+            ],
+            "majority_baseline": 0.6667,
+            "net_gain": 0.2244,
+            "null_rate": 0.5,
+            "z_vs_majority": 5.9445,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 102,
+            "total": 156,
+            "preservation": 0.6538,
+            "ci95": [
+              0.5763,
+              0.724
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              58,
+              44,
+              36,
+              18
+            ],
+            "majority_baseline": 0.3718,
+            "net_gain": 0.2821,
+            "null_rate": 0.25,
+            "z_vs_majority": 7.2893,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              151,
+              5
+            ],
+            "majority_baseline": 0.9679,
+            "net_gain": 0.0321,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.2728,
+            "p_vs_majority": 0.023039,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 125,
+            "total": 156,
+            "preservation": 0.8013,
+            "ci95": [
+              0.7318,
+              0.8563
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              112,
+              30,
+              12,
+              2
+            ],
+            "majority_baseline": 0.7179,
+            "net_gain": 0.0833,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.313,
+            "p_vs_majority": 0.020724,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0064,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.0032,
+            "p_vs_majority": 0.315754,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 107,
+            "total": 156,
+            "preservation": 0.6859,
+            "ci95": [
+              0.6093,
+              0.7535
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.0449,
+            "null_rate": 0.25,
+            "z_vs_majority": -1.2635,
+            "p_vs_majority": 0.206401,
+            "p_vs_null_uniform": 0.0
+          }
+        }
+      },
+      "K2_COMB": {
+        "K": 2,
+        "bits": 1.0,
+        "kept": 156,
+        "total": 156,
+        "preservation": 1.0,
+        "ci95": [
+          0.976,
+          1.0
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          155,
+          1
+        ],
+        "majority_baseline": 0.9936,
+        "net_gain": 0.0064,
+        "null_rate": 0.5,
+        "z_vs_majority": 1.0032,
+        "p_vs_majority": 0.315754,
+        "p_vs_null_uniform": 0.0
+      },
+      "K4_COMB": {
+        "K": 4,
+        "bits": 2.0,
+        "kept": 107,
+        "total": 156,
+        "preservation": 0.6859,
+        "ci95": [
+          0.6093,
+          0.7535
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          114,
+          38,
+          3,
+          1
+        ],
+        "majority_baseline": 0.7308,
+        "net_gain": -0.0449,
+        "null_rate": 0.25,
+        "z_vs_majority": -1.2635,
+        "p_vs_majority": 0.206401,
+        "p_vs_null_uniform": 0.0
+      }
+    },
+    {
+      "type": "feature_noise_0.20",
+      "perturbations_per_graph": 1,
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0064,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.0032,
+            "p_vs_majority": 0.315754,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 93,
+            "total": 156,
+            "preservation": 0.5962,
+            "ci95": [
+              0.5177,
+              0.6699
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.1346,
+            "null_rate": 0.25,
+            "z_vs_majority": -3.7906,
+            "p_vs_majority": 0.00015,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 153,
+            "total": 156,
+            "preservation": 0.9808,
+            "ci95": [
+              0.945,
+              0.9934
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": -0.0128,
+            "null_rate": 0.5,
+            "z_vs_majority": -2.0064,
+            "p_vs_majority": 0.044809,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 102,
+            "total": 156,
+            "preservation": 0.6538,
+            "ci95": [
+              0.5763,
+              0.724
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              63,
+              55,
+              37,
+              1
+            ],
+            "majority_baseline": 0.4038,
+            "net_gain": 0.25,
+            "null_rate": 0.25,
+            "z_vs_majority": 6.3638,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 153,
+            "total": 156,
+            "preservation": 0.9808,
+            "ci95": [
+              0.945,
+              0.9934
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.1346,
+            "null_rate": 0.5,
+            "z_vs_majority": 4.66,
+            "p_vs_majority": 3e-06,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 153,
+            "total": 156,
+            "preservation": 0.9808,
+            "ci95": [
+              0.945,
+              0.9934
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.1346,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.66,
+            "p_vs_majority": 3e-06,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 114,
+            "total": 156,
+            "preservation": 0.7308,
+            "ci95": [
+              0.6562,
+              0.7942
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              104,
+              52
+            ],
+            "majority_baseline": 0.6667,
+            "net_gain": 0.0641,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.6984,
+            "p_vs_majority": 0.089429,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 73,
+            "total": 156,
+            "preservation": 0.4679,
+            "ci95": [
+              0.3914,
+              0.5461
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              58,
+              44,
+              36,
+              18
+            ],
+            "majority_baseline": 0.3718,
+            "net_gain": 0.0962,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.485,
+            "p_vs_majority": 0.012955,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 151,
+            "total": 156,
+            "preservation": 0.9679,
+            "ci95": [
+              0.9272,
+              0.9862
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              151,
+              5
+            ],
+            "majority_baseline": 0.9679,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 102,
+            "total": 156,
+            "preservation": 0.6538,
+            "ci95": [
+              0.5763,
+              0.724
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              112,
+              30,
+              12,
+              2
+            ],
+            "majority_baseline": 0.7179,
+            "net_gain": -0.0641,
+            "null_rate": 0.25,
+            "z_vs_majority": -1.7792,
+            "p_vs_majority": 0.075206,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 156,
+            "total": 156,
+            "preservation": 1.0,
+            "ci95": [
+              0.976,
+              1.0
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": 0.0064,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.0032,
+            "p_vs_majority": 0.315754,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 94,
+            "total": 156,
+            "preservation": 0.6026,
+            "ci95": [
+              0.5242,
+              0.676
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.1282,
+            "null_rate": 0.25,
+            "z_vs_majority": -3.6101,
+            "p_vs_majority": 0.000306,
+            "p_vs_null_uniform": 0.0
+          }
+        }
+      },
+      "K2_COMB": {
+        "K": 2,
+        "bits": 1.0,
+        "kept": 156,
+        "total": 156,
+        "preservation": 1.0,
+        "ci95": [
+          0.976,
+          1.0
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          155,
+          1
+        ],
+        "majority_baseline": 0.9936,
+        "net_gain": 0.0064,
+        "null_rate": 0.5,
+        "z_vs_majority": 1.0032,
+        "p_vs_majority": 0.315754,
+        "p_vs_null_uniform": 0.0
+      },
+      "K4_COMB": {
+        "K": 4,
+        "bits": 2.0,
+        "kept": 94,
+        "total": 156,
+        "preservation": 0.6026,
+        "ci95": [
+          0.5242,
+          0.676
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          114,
+          38,
+          3,
+          1
+        ],
+        "majority_baseline": 0.7308,
+        "net_gain": -0.1282,
+        "null_rate": 0.25,
+        "z_vs_majority": -3.6101,
+        "p_vs_majority": 0.000306,
+        "p_vs_null_uniform": 0.0
+      }
+    },
+    {
+      "type": "feature_noise_0.40",
+      "perturbations_per_graph": 1,
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 137,
+            "total": 156,
+            "preservation": 0.8782,
+            "ci95": [
+              0.8176,
+              0.9206
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": -0.1154,
+            "null_rate": 0.5,
+            "z_vs_majority": -18.058,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 70,
+            "total": 156,
+            "preservation": 0.4487,
+            "ci95": [
+              0.3728,
+              0.5271
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.2821,
+            "null_rate": 0.25,
+            "z_vs_majority": -7.9421,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 131,
+            "total": 156,
+            "preservation": 0.8397,
+            "ci95": [
+              0.7741,
+              0.889
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": -0.1538,
+            "null_rate": 0.5,
+            "z_vs_majority": -24.0773,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 64,
+            "total": 156,
+            "preservation": 0.4103,
+            "ci95": [
+              0.3361,
+              0.4887
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              63,
+              55,
+              37,
+              1
+            ],
+            "majority_baseline": 0.4038,
+            "net_gain": 0.0064,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.1632,
+            "p_vs_majority": 0.870382,
+            "p_vs_null_uniform": 4e-06
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 142,
+            "total": 156,
+            "preservation": 0.9103,
+            "ci95": [
+              0.855,
+              0.9458
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.0641,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.2191,
+            "p_vs_majority": 0.026482,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 142,
+            "total": 156,
+            "preservation": 0.9103,
+            "ci95": [
+              0.855,
+              0.9458
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              132,
+              24
+            ],
+            "majority_baseline": 0.8462,
+            "net_gain": 0.0641,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.2191,
+            "p_vs_majority": 0.026482,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 97,
+            "total": 156,
+            "preservation": 0.6218,
+            "ci95": [
+              0.5436,
+              0.6941
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              104,
+              52
+            ],
+            "majority_baseline": 0.6667,
+            "net_gain": -0.0449,
+            "null_rate": 0.5,
+            "z_vs_majority": -1.1889,
+            "p_vs_majority": 0.234483,
+            "p_vs_null_uniform": 0.002347
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 50,
+            "total": 156,
+            "preservation": 0.3205,
+            "ci95": [
+              0.2524,
+              0.3973
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              58,
+              44,
+              36,
+              18
+            ],
+            "majority_baseline": 0.3718,
+            "net_gain": -0.0513,
+            "null_rate": 0.25,
+            "z_vs_majority": -1.3253,
+            "p_vs_majority": 0.18506,
+            "p_vs_null_uniform": 0.041962
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 138,
+            "total": 156,
+            "preservation": 0.8846,
+            "ci95": [
+              0.825,
+              0.9258
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              151,
+              5
+            ],
+            "majority_baseline": 0.9679,
+            "net_gain": -0.0833,
+            "null_rate": 0.5,
+            "z_vs_majority": -5.9092,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 87,
+            "total": 156,
+            "preservation": 0.5577,
+            "ci95": [
+              0.4793,
+              0.6333
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              112,
+              30,
+              12,
+              2
+            ],
+            "majority_baseline": 0.7179,
+            "net_gain": -0.1603,
+            "null_rate": 0.25,
+            "z_vs_majority": -4.448,
+            "p_vs_majority": 9e-06,
+            "p_vs_null_uniform": 0.0
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "kept": 136,
+            "total": 156,
+            "preservation": 0.8718,
+            "ci95": [
+              0.8103,
+              0.9155
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              155,
+              1
+            ],
+            "majority_baseline": 0.9936,
+            "net_gain": -0.1218,
+            "null_rate": 0.5,
+            "z_vs_majority": -19.0612,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "kept": 70,
+            "total": 156,
+            "preservation": 0.4487,
+            "ci95": [
+              0.3728,
+              0.5271
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              114,
+              38,
+              3,
+              1
+            ],
+            "majority_baseline": 0.7308,
+            "net_gain": -0.2821,
+            "null_rate": 0.25,
+            "z_vs_majority": -7.9421,
+            "p_vs_majority": 0.0,
+            "p_vs_null_uniform": 0.0
+          }
+        }
+      },
+      "K2_COMB": {
+        "K": 2,
+        "bits": 1.0,
+        "kept": 136,
+        "total": 156,
+        "preservation": 0.8718,
+        "ci95": [
+          0.8103,
+          0.9155
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          155,
+          1
+        ],
+        "majority_baseline": 0.9936,
+        "net_gain": -0.1218,
+        "null_rate": 0.5,
+        "z_vs_majority": -19.0612,
+        "p_vs_majority": 0.0,
+        "p_vs_null_uniform": 0.0
+      },
+      "K4_COMB": {
+        "K": 4,
+        "bits": 2.0,
+        "kept": 70,
+        "total": 156,
+        "preservation": 0.4487,
+        "ci95": [
+          0.3728,
+          0.5271
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          114,
+          38,
+          3,
+          1
+        ],
+        "majority_baseline": 0.7308,
+        "net_gain": -0.2821,
+        "null_rate": 0.25,
+        "z_vs_majority": -7.9421,
+        "p_vs_majority": 0.0,
+        "p_vs_null_uniform": 0.0
+      }
+    }
+  ],
+  "verdict": {
+    "H_C5a_broad_robustness": false,
+    "H_C5b_narrow_robustness": true,
+    "one_bit_survives": [],
+    "one_bit_fails": [
+      "vertex_1",
+      "vertex_2",
+      "edge_delete_1",
+      "edge_delete_2",
+      "edge_add_1",
+      "edge_add_2",
+      "feature_noise_0.05",
+      "feature_noise_0.10",
+      "feature_noise_0.20",
+      "feature_noise_0.40"
+    ],
+    "any_two_bit_breakthrough": true,
+    "claim": "1 比特只在少数扰动下存活，产品必须声明扰动范围"
+  }
+}

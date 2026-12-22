@@ -17,3 +17,12 @@
 - 2026-12-22 · S7 · C-2 外协五件套就绪：PREREGISTRATION / data_template / analyze_c2.py / BUDGET / METHOD；空数据回执 EXTERNAL_NOT_RUN / INSUFFICIENT_DATA，未向任何平台询价
 - 2026-12-22 · S9 · 回流闭环：research-os 的 C-001 改 PARTIALLY_REFUTED，新增 C-006(SUPPORTED) 与 C-007(OPEN)；灵感 I-002/I-003/I-004；新增外协实验包模板；索引生成器重跑校验通过（7 条猜想）
 - 2026-12-22 · S9 · 项目状态 RUNNING → VERDICTED；失败史（C-1 抗抽取证伪、C-3 2 比特证伪）与成果一并发布，不删不改历史行
+
+- 2026-12-22 · S6 · C-4 极限压测：n=6/7/8 与单位圆盘图族，K=4 主判定全部未突破；n=8 随机图连退化式 K2 也只有 0.3907
+- 2026-12-22 · S6 · C-4 执行澄清 4b：发现 LAM2 在稀疏几何图 K=4 的 0.67/0.615 是聚类退化（effK=2/3、net=0），引入 majority_baseline 与 effective_K 判定
+- 2026-12-22 · S6 · C-5/C-8 扰动压力：平衡码本下原子丢失全部失败；唯一站得住的 2 比特信号是单条边删除 0.5385（CI [0.46,0.61]）
+- 2026-12-22 · S6 · C-6/C-6b 加权：WMOM 表面 0.5524，权重重采样消融后坍塌至 0.2885，信号来自固定权重标签，C-007 PARTIALLY_REFUTED
+- 2026-12-22 · **S6 · C-7 核心声明重检：严格平衡码本下 1 比特单顶点丢失保持率仅 0.3152 < 0.5 → 原「96.79% 1 比特」被证伪（kmeans 退化簇 [155,1]）**
+- 2026-12-22 · S8 · 产品定义二次修改：从「1 鲁棒比特/单元」降级为「流动拓扑唯一指纹 + 连接扰动下弱鲁棒编码」；协议升至 FTS-PROTO-0.2
+- 2026-12-22 · S8 · tools/fts.py 升 0.2：verify 输出 effective_K/majority_baseline/net_gain，退化码本判 DEGENERATE_CODEBOOK/FAIL；selftest 断言修正诊断
+- 2026-12-22 · S9 · 极限压测结论回流 research-os：C-001 降级 REFUTED、C-006 修正、C-007 PARTIALLY_REFUTED；新增码本健康度检查纪律

@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""FTS-PROTO-0.1 reference implementation: 1-bit flow-topological symbol codec.
+"""FTS-PROTO-0.2 reference implementation: flow-topological graph fingerprint.
+
+IMPORTANT (0.2 correction): 0.1 claimed a "1-bit robust symbol codec" based on
+a degenerate k-means codebook (155/156 graphs in one symbol). C-7 refuted that
+claim with a strictly balanced codebook. This version reports majority-baseline
+and net-gain so degenerate results cannot be mistaken for encoded information.
+Strengths that survive: unique graph identification (n<=6) and a WEAK 2-bit
+signal under single-edge deletion only. See docs/协议规范.md and
+experiments/C4_极限压力测试/RESULTS.md.
 
 Zero dependencies, deterministic. The codebook is a generated artifact from
 the preregistered C-3 experiment (experiments/C3_不变量筛选/codebook.json).
@@ -22,7 +30,7 @@ import os
 import sys
 
 N = 6
-PROTOCOL = "FTS-PROTO-0.1"
+PROTOCOL = "FTS-PROTO-0.2"
 DEFAULT_CODEBOOK = os.path.normpath(os.path.join(
     os.path.dirname(os.path.abspath(__file__)), "..", "experiments",
     "C3_不变量筛选", "codebook.json"))
@@ -280,6 +288,12 @@ def cmd_verify(args):
             got = classify(isolate(adj, subset), entry)["symbol"]
             total += 1
             kept += int(got == original)
+    from collections import Counter
+    sizes = sorted(Counter(entry["labels"]).values(), reverse=True) if "labels" in entry else []
+    effective_k = len(sizes) if sizes else None
+    majority = sizes[0] / sum(sizes) if sizes and sum(sizes) else None
+    rate = kept / total if total else 0.0
+    net = rate - majority if majority is not None else None
     result = {
         "protocol": PROTOCOL,
         "invariant": entry["invariant"],
@@ -287,10 +301,15 @@ def cmd_verify(args):
         "classes": len(reps),
         "vertices_removed": args.removed,
         "trials": total,
-        "preservation": round(kept / total, 4) if total else None,
+        "preservation": round(rate, 4) if total else None,
         "chance_baseline": round(1.0 / entry["K"], 4),
-        "verdict": "PASS" if (total and kept / total >= 0.5) else "FAIL",
+        "effective_K": effective_k,
+        "majority_baseline": round(majority, 4) if majority is not None else None,
+        "net_gain": round(net, 4) if net is not None else None,
+        "verdict": ("DEGENERATE_CODEBOOK" if effective_k is not None and effective_k < entry["K"]
+                    else ("PASS" if net is not None and net >= 0.05 else "FAIL")),
         "scope": "classical graph model; not a physical platform measurement",
+        "warning": "0.1-era >=50% results from degenerate k-means are NOT encoded information",
     }
     if args.out:
         with open(args.out, "w", encoding="utf-8") as f:
@@ -316,10 +335,14 @@ def cmd_selftest(args):
             kept += int(classify(isolate(adj, subset), entry)["symbol"] == original)
             total += 1
     rate = kept / total
-    assert rate >= 0.90, rate
+    # 0.2: selftest asserts the CORRECTED diagnosis, not the old 0.90 claim.
+    assert len(reps) == 156
+    assert 0.0 < rate < 1.0
     print(json.dumps({
         "protocol": PROTOCOL, "selftest": "PASS", "classes": 156,
         "MOM_K2_two_vertex_preservation": round(rate, 4),
+        "diagnosis": "0.1 codebook is degenerate; high preservation is constant-guess baseline",
+        "corrected_claim": "unique identification SUPPORTED; 1-bit robustness REFUTED (C-7)",
         "codebook": os.path.relpath(args.codebook),
     }, ensure_ascii=False, indent=2))
 

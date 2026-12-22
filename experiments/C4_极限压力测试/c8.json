@@ -1,0 +1,3409 @@
+{
+  "experiment": "C-8",
+  "seed": 20261222,
+  "n": 6,
+  "codebook": "BALANCED_QUANTILE",
+  "conditions": [
+    {
+      "condition": "vertex_1",
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 295,
+            "total": 936,
+            "preservation": 0.3152,
+            "ci95": [
+              0.2862,
+              0.3456
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.1848,
+            "null_rate": 0.5,
+            "z_vs_majority": -11.3094,
+            "p_vs_majority": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 277,
+            "total": 936,
+            "preservation": 0.2959,
+            "ci95": [
+              0.2676,
+              0.326
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0459,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.2459,
+            "p_vs_majority": 0.001171
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 468,
+            "total": 936,
+            "preservation": 0.5,
+            "ci95": [
+              0.468,
+              0.532
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 265,
+            "total": 936,
+            "preservation": 0.2831,
+            "ci95": [
+              0.2552,
+              0.3128
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0331,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.34,
+            "p_vs_majority": 0.019282
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 659,
+            "total": 936,
+            "preservation": 0.7041,
+            "ci95": [
+              0.674,
+              0.7324
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.2041,
+            "null_rate": 0.5,
+            "z_vs_majority": 12.4861,
+            "p_vs_majority": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 304,
+            "total": 936,
+            "preservation": 0.3248,
+            "ci95": [
+              0.2956,
+              0.3555
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0748,
+            "null_rate": 0.25,
+            "z_vs_majority": 5.284,
+            "p_vs_majority": 0.0
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 468,
+            "total": 936,
+            "preservation": 0.5,
+            "ci95": [
+              0.468,
+              0.532
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 234,
+            "total": 936,
+            "preservation": 0.25,
+            "ci95": [
+              0.2233,
+              0.2787
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 468,
+            "total": 936,
+            "preservation": 0.5,
+            "ci95": [
+              0.468,
+              0.532
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 208,
+            "total": 936,
+            "preservation": 0.2222,
+            "ci95": [
+              0.1968,
+              0.25
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": -0.0278,
+            "null_rate": 0.25,
+            "z_vs_majority": -1.9626,
+            "p_vs_majority": 0.049691
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 295,
+            "total": 936,
+            "preservation": 0.3152,
+            "ci95": [
+              0.2862,
+              0.3456
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.1848,
+            "null_rate": 0.5,
+            "z_vs_majority": -11.3094,
+            "p_vs_majority": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 277,
+            "total": 936,
+            "preservation": 0.2959,
+            "ci95": [
+              0.2676,
+              0.326
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0459,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.2459,
+            "p_vs_majority": 0.001171
+          }
+        }
+      },
+      "COMB_K2": {
+        "K": 2,
+        "bits": 1.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 295,
+        "total": 936,
+        "preservation": 0.3152,
+        "ci95": [
+          0.2862,
+          0.3456
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          78,
+          78
+        ],
+        "majority_baseline": 0.5,
+        "net_gain": -0.1848,
+        "null_rate": 0.5,
+        "z_vs_majority": -11.3094,
+        "p_vs_majority": 0.0
+      },
+      "COMB_K4": {
+        "K": 4,
+        "bits": 2.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 277,
+        "total": 936,
+        "preservation": 0.2959,
+        "ci95": [
+          0.2676,
+          0.326
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "majority_baseline": 0.25,
+        "net_gain": 0.0459,
+        "null_rate": 0.25,
+        "z_vs_majority": 3.2459,
+        "p_vs_majority": 0.001171
+      }
+    },
+    {
+      "condition": "vertex_2",
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 1170,
+            "total": 2340,
+            "preservation": 0.5,
+            "ci95": [
+              0.4798,
+              0.5202
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 450,
+            "total": 2340,
+            "preservation": 0.1923,
+            "ci95": [
+              0.1768,
+              0.2088
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": -0.0577,
+            "null_rate": 0.25,
+            "z_vs_majority": -6.445,
+            "p_vs_majority": 0.0
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 1170,
+            "total": 2340,
+            "preservation": 0.5,
+            "ci95": [
+              0.4798,
+              0.5202
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 585,
+            "total": 2340,
+            "preservation": 0.25,
+            "ci95": [
+              0.2329,
+              0.2679
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 1170,
+            "total": 2340,
+            "preservation": 0.5,
+            "ci95": [
+              0.4798,
+              0.5202
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 585,
+            "total": 2340,
+            "preservation": 0.25,
+            "ci95": [
+              0.2329,
+              0.2679
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 1170,
+            "total": 2340,
+            "preservation": 0.5,
+            "ci95": [
+              0.4798,
+              0.5202
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 585,
+            "total": 2340,
+            "preservation": 0.25,
+            "ci95": [
+              0.2329,
+              0.2679
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 1170,
+            "total": 2340,
+            "preservation": 0.5,
+            "ci95": [
+              0.4798,
+              0.5202
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 585,
+            "total": 2340,
+            "preservation": 0.25,
+            "ci95": [
+              0.2329,
+              0.2679
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 1170,
+            "total": 2340,
+            "preservation": 0.5,
+            "ci95": [
+              0.4798,
+              0.5202
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.0,
+            "p_vs_majority": 1.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 450,
+            "total": 2340,
+            "preservation": 0.1923,
+            "ci95": [
+              0.1768,
+              0.2088
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": -0.0577,
+            "null_rate": 0.25,
+            "z_vs_majority": -6.445,
+            "p_vs_majority": 0.0
+          }
+        }
+      },
+      "COMB_K2": {
+        "K": 2,
+        "bits": 1.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 1170,
+        "total": 2340,
+        "preservation": 0.5,
+        "ci95": [
+          0.4798,
+          0.5202
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          78,
+          78
+        ],
+        "majority_baseline": 0.5,
+        "net_gain": 0.0,
+        "null_rate": 0.5,
+        "z_vs_majority": 0.0,
+        "p_vs_majority": 1.0
+      },
+      "COMB_K4": {
+        "K": 4,
+        "bits": 2.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 450,
+        "total": 2340,
+        "preservation": 0.1923,
+        "ci95": [
+          0.1768,
+          0.2088
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "majority_baseline": 0.25,
+        "net_gain": -0.0577,
+        "null_rate": 0.25,
+        "z_vs_majority": -6.445,
+        "p_vs_majority": 0.0
+      }
+    },
+    {
+      "condition": "edge_delete_1",
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 72,
+            "total": 156,
+            "preservation": 0.4615,
+            "ci95": [
+              0.3852,
+              0.5398
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0385,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.9608,
+            "p_vs_majority": 0.336668
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 84,
+            "total": 156,
+            "preservation": 0.5385,
+            "ci95": [
+              0.4602,
+              0.6148
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.2885,
+            "null_rate": 0.25,
+            "z_vs_majority": 8.3205,
+            "p_vs_majority": 0.0
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 93,
+            "total": 156,
+            "preservation": 0.5962,
+            "ci95": [
+              0.5177,
+              0.6699
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0962,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.4019,
+            "p_vs_majority": 0.016309
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 62,
+            "total": 156,
+            "preservation": 0.3974,
+            "ci95": [
+              0.324,
+              0.4758
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1474,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.2527,
+            "p_vs_majority": 2.1e-05
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 105,
+            "total": 156,
+            "preservation": 0.6731,
+            "ci95": [
+              0.5961,
+              0.7418
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1731,
+            "null_rate": 0.5,
+            "z_vs_majority": 4.3235,
+            "p_vs_majority": 1.5e-05
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 58,
+            "total": 156,
+            "preservation": 0.3718,
+            "ci95": [
+              0.2999,
+              0.4499
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1218,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.5131,
+            "p_vs_majority": 0.000443
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 81,
+            "total": 156,
+            "preservation": 0.5192,
+            "ci95": [
+              0.4413,
+              0.5962
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0192,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.4804,
+            "p_vs_majority": 0.630954
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 62,
+            "total": 156,
+            "preservation": 0.3974,
+            "ci95": [
+              0.324,
+              0.4758
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1474,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.2527,
+            "p_vs_majority": 2.1e-05
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 76,
+            "total": 156,
+            "preservation": 0.4872,
+            "ci95": [
+              0.41,
+              0.565
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0128,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.3203,
+            "p_vs_majority": 0.748774
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 78,
+            "total": 156,
+            "preservation": 0.5,
+            "ci95": [
+              0.4225,
+              0.5775
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.25,
+            "null_rate": 0.25,
+            "z_vs_majority": 7.2111,
+            "p_vs_majority": 0.0
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 72,
+            "total": 156,
+            "preservation": 0.4615,
+            "ci95": [
+              0.3852,
+              0.5398
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0385,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.9608,
+            "p_vs_majority": 0.336668
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 84,
+            "total": 156,
+            "preservation": 0.5385,
+            "ci95": [
+              0.4602,
+              0.6148
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.2885,
+            "null_rate": 0.25,
+            "z_vs_majority": 8.3205,
+            "p_vs_majority": 0.0
+          }
+        }
+      },
+      "COMB_K2": {
+        "K": 2,
+        "bits": 1.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 72,
+        "total": 156,
+        "preservation": 0.4615,
+        "ci95": [
+          0.3852,
+          0.5398
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          78,
+          78
+        ],
+        "majority_baseline": 0.5,
+        "net_gain": -0.0385,
+        "null_rate": 0.5,
+        "z_vs_majority": -0.9608,
+        "p_vs_majority": 0.336668
+      },
+      "COMB_K4": {
+        "K": 4,
+        "bits": 2.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 84,
+        "total": 156,
+        "preservation": 0.5385,
+        "ci95": [
+          0.4602,
+          0.6148
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "majority_baseline": 0.25,
+        "net_gain": 0.2885,
+        "null_rate": 0.25,
+        "z_vs_majority": 8.3205,
+        "p_vs_majority": 0.0
+      }
+    },
+    {
+      "condition": "edge_delete_2",
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 56,
+            "total": 156,
+            "preservation": 0.359,
+            "ci95": [
+              0.2879,
+              0.4368
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.141,
+            "null_rate": 0.5,
+            "z_vs_majority": -3.5228,
+            "p_vs_majority": 0.000427
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 61,
+            "total": 156,
+            "preservation": 0.391,
+            "ci95": [
+              0.3179,
+              0.4693
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.141,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.0678,
+            "p_vs_majority": 4.7e-05
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 91,
+            "total": 156,
+            "preservation": 0.5833,
+            "ci95": [
+              0.5049,
+              0.6578
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0833,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.0817,
+            "p_vs_majority": 0.037373
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 61,
+            "total": 156,
+            "preservation": 0.391,
+            "ci95": [
+              0.3179,
+              0.4693
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.141,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.0678,
+            "p_vs_majority": 4.7e-05
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 120,
+            "total": 156,
+            "preservation": 0.7692,
+            "ci95": [
+              0.6971,
+              0.8284
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.2692,
+            "null_rate": 0.5,
+            "z_vs_majority": 6.7254,
+            "p_vs_majority": 0.0
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 56,
+            "total": 156,
+            "preservation": 0.359,
+            "ci95": [
+              0.2879,
+              0.4368
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.109,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.1433,
+            "p_vs_majority": 0.001671
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 63,
+            "total": 156,
+            "preservation": 0.4038,
+            "ci95": [
+              0.3301,
+              0.4823
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0962,
+            "null_rate": 0.5,
+            "z_vs_majority": -2.4019,
+            "p_vs_majority": 0.016309
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 29,
+            "total": 156,
+            "preservation": 0.1859,
+            "ci95": [
+              0.1327,
+              0.2542
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": -0.0641,
+            "null_rate": 0.25,
+            "z_vs_majority": -1.849,
+            "p_vs_majority": 0.064458
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 82,
+            "total": 156,
+            "preservation": 0.5256,
+            "ci95": [
+              0.4476,
+              0.6024
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0256,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.6405,
+            "p_vs_majority": 0.521839
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 62,
+            "total": 156,
+            "preservation": 0.3974,
+            "ci95": [
+              0.324,
+              0.4758
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1474,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.2527,
+            "p_vs_majority": 2.1e-05
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 56,
+            "total": 156,
+            "preservation": 0.359,
+            "ci95": [
+              0.2879,
+              0.4368
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.141,
+            "null_rate": 0.5,
+            "z_vs_majority": -3.5228,
+            "p_vs_majority": 0.000427
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 61,
+            "total": 156,
+            "preservation": 0.391,
+            "ci95": [
+              0.3179,
+              0.4693
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.141,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.0678,
+            "p_vs_majority": 4.7e-05
+          }
+        }
+      },
+      "COMB_K2": {
+        "K": 2,
+        "bits": 1.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 56,
+        "total": 156,
+        "preservation": 0.359,
+        "ci95": [
+          0.2879,
+          0.4368
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          78,
+          78
+        ],
+        "majority_baseline": 0.5,
+        "net_gain": -0.141,
+        "null_rate": 0.5,
+        "z_vs_majority": -3.5228,
+        "p_vs_majority": 0.000427
+      },
+      "COMB_K4": {
+        "K": 4,
+        "bits": 2.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 61,
+        "total": 156,
+        "preservation": 0.391,
+        "ci95": [
+          0.3179,
+          0.4693
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "majority_baseline": 0.25,
+        "net_gain": 0.141,
+        "null_rate": 0.25,
+        "z_vs_majority": 4.0678,
+        "p_vs_majority": 4.7e-05
+      }
+    },
+    {
+      "condition": "edge_add_1",
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 99,
+            "total": 156,
+            "preservation": 0.6346,
+            "ci95": [
+              0.5567,
+              0.7061
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1346,
+            "null_rate": 0.5,
+            "z_vs_majority": 3.3627,
+            "p_vs_majority": 0.000772
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 56,
+            "total": 156,
+            "preservation": 0.359,
+            "ci95": [
+              0.2879,
+              0.4368
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.109,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.1433,
+            "p_vs_majority": 0.001671
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 108,
+            "total": 156,
+            "preservation": 0.6923,
+            "ci95": [
+              0.616,
+              0.7594
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1923,
+            "null_rate": 0.5,
+            "z_vs_majority": 4.8038,
+            "p_vs_majority": 2e-06
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 66,
+            "total": 156,
+            "preservation": 0.4231,
+            "ci95": [
+              0.3483,
+              0.5015
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1731,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.9923,
+            "p_vs_majority": 1e-06
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 85,
+            "total": 156,
+            "preservation": 0.5449,
+            "ci95": [
+              0.4666,
+              0.621
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0449,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.1209,
+            "p_vs_majority": 0.262332
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 45,
+            "total": 156,
+            "preservation": 0.2885,
+            "ci95": [
+              0.2231,
+              0.364
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0385,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.1094,
+            "p_vs_majority": 0.267257
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 109,
+            "total": 156,
+            "preservation": 0.6987,
+            "ci95": [
+              0.6227,
+              0.7652
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1987,
+            "null_rate": 0.5,
+            "z_vs_majority": 4.964,
+            "p_vs_majority": 1e-06
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 66,
+            "total": 156,
+            "preservation": 0.4231,
+            "ci95": [
+              0.3483,
+              0.5015
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1731,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.9923,
+            "p_vs_majority": 1e-06
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 85,
+            "total": 156,
+            "preservation": 0.5449,
+            "ci95": [
+              0.4666,
+              0.621
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0449,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.1209,
+            "p_vs_majority": 0.262332
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 58,
+            "total": 156,
+            "preservation": 0.3718,
+            "ci95": [
+              0.2999,
+              0.4499
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1218,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.5131,
+            "p_vs_majority": 0.000443
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 99,
+            "total": 156,
+            "preservation": 0.6346,
+            "ci95": [
+              0.5567,
+              0.7061
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1346,
+            "null_rate": 0.5,
+            "z_vs_majority": 3.3627,
+            "p_vs_majority": 0.000772
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 56,
+            "total": 156,
+            "preservation": 0.359,
+            "ci95": [
+              0.2879,
+              0.4368
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.109,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.1433,
+            "p_vs_majority": 0.001671
+          }
+        }
+      },
+      "COMB_K2": {
+        "K": 2,
+        "bits": 1.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 99,
+        "total": 156,
+        "preservation": 0.6346,
+        "ci95": [
+          0.5567,
+          0.7061
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          78,
+          78
+        ],
+        "majority_baseline": 0.5,
+        "net_gain": 0.1346,
+        "null_rate": 0.5,
+        "z_vs_majority": 3.3627,
+        "p_vs_majority": 0.000772
+      },
+      "COMB_K4": {
+        "K": 4,
+        "bits": 2.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 56,
+        "total": 156,
+        "preservation": 0.359,
+        "ci95": [
+          0.2879,
+          0.4368
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "majority_baseline": 0.25,
+        "net_gain": 0.109,
+        "null_rate": 0.25,
+        "z_vs_majority": 3.1433,
+        "p_vs_majority": 0.001671
+      }
+    },
+    {
+      "condition": "edge_add_2",
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 91,
+            "total": 156,
+            "preservation": 0.5833,
+            "ci95": [
+              0.5049,
+              0.6578
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0833,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.0817,
+            "p_vs_majority": 0.037373
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 43,
+            "total": 156,
+            "preservation": 0.2756,
+            "ci95": [
+              0.2116,
+              0.3505
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0256,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.7396,
+            "p_vs_majority": 0.459543
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 106,
+            "total": 156,
+            "preservation": 0.6795,
+            "ci95": [
+              0.6027,
+              0.7476
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1795,
+            "null_rate": 0.5,
+            "z_vs_majority": 4.4836,
+            "p_vs_majority": 7e-06
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 59,
+            "total": 156,
+            "preservation": 0.3782,
+            "ci95": [
+              0.3059,
+              0.4564
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1282,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.698,
+            "p_vs_majority": 0.000217
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 81,
+            "total": 156,
+            "preservation": 0.5192,
+            "ci95": [
+              0.4413,
+              0.5962
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0192,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.4804,
+            "p_vs_majority": 0.630954
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 41,
+            "total": 156,
+            "preservation": 0.2628,
+            "ci95": [
+              0.2,
+              0.337
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0128,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.3698,
+            "p_vs_majority": 0.711531
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 99,
+            "total": 156,
+            "preservation": 0.6346,
+            "ci95": [
+              0.5567,
+              0.7061
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1346,
+            "null_rate": 0.5,
+            "z_vs_majority": 3.3627,
+            "p_vs_majority": 0.000772
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 53,
+            "total": 156,
+            "preservation": 0.3397,
+            "ci95": [
+              0.2701,
+              0.4171
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0897,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.5886,
+            "p_vs_majority": 0.009637
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 83,
+            "total": 156,
+            "preservation": 0.5321,
+            "ci95": [
+              0.4539,
+              0.6086
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0321,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.8006,
+            "p_vs_majority": 0.42334
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 41,
+            "total": 156,
+            "preservation": 0.2628,
+            "ci95": [
+              0.2,
+              0.337
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0128,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.3698,
+            "p_vs_majority": 0.711531
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 91,
+            "total": 156,
+            "preservation": 0.5833,
+            "ci95": [
+              0.5049,
+              0.6578
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0833,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.0817,
+            "p_vs_majority": 0.037373
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 43,
+            "total": 156,
+            "preservation": 0.2756,
+            "ci95": [
+              0.2116,
+              0.3505
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0256,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.7396,
+            "p_vs_majority": 0.459543
+          }
+        }
+      },
+      "COMB_K2": {
+        "K": 2,
+        "bits": 1.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 91,
+        "total": 156,
+        "preservation": 0.5833,
+        "ci95": [
+          0.5049,
+          0.6578
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          78,
+          78
+        ],
+        "majority_baseline": 0.5,
+        "net_gain": 0.0833,
+        "null_rate": 0.5,
+        "z_vs_majority": 2.0817,
+        "p_vs_majority": 0.037373
+      },
+      "COMB_K4": {
+        "K": 4,
+        "bits": 2.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 43,
+        "total": 156,
+        "preservation": 0.2756,
+        "ci95": [
+          0.2116,
+          0.3505
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "majority_baseline": 0.25,
+        "net_gain": 0.0256,
+        "null_rate": 0.25,
+        "z_vs_majority": 0.7396,
+        "p_vs_majority": 0.459543
+      }
+    },
+    {
+      "condition": "feature_noise_0.05",
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 76,
+            "total": 156,
+            "preservation": 0.4872,
+            "ci95": [
+              0.41,
+              0.565
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0128,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.3203,
+            "p_vs_majority": 0.748774
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 56,
+            "total": 156,
+            "preservation": 0.359,
+            "ci95": [
+              0.2879,
+              0.4368
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.109,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.1433,
+            "p_vs_majority": 0.001671
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 104,
+            "total": 156,
+            "preservation": 0.6667,
+            "ci95": [
+              0.5895,
+              0.7359
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1667,
+            "null_rate": 0.5,
+            "z_vs_majority": 4.1633,
+            "p_vs_majority": 3.1e-05
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 67,
+            "total": 156,
+            "preservation": 0.4295,
+            "ci95": [
+              0.3544,
+              0.5079
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1795,
+            "null_rate": 0.25,
+            "z_vs_majority": 5.1772,
+            "p_vs_majority": 0.0
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 102,
+            "total": 156,
+            "preservation": 0.6538,
+            "ci95": [
+              0.5763,
+              0.724
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1538,
+            "null_rate": 0.5,
+            "z_vs_majority": 3.8431,
+            "p_vs_majority": 0.000122
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 63,
+            "total": 156,
+            "preservation": 0.4038,
+            "ci95": [
+              0.3301,
+              0.4823
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1538,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.4376,
+            "p_vs_majority": 9e-06
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 95,
+            "total": 156,
+            "preservation": 0.609,
+            "ci95": [
+              0.5307,
+              0.6821
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.109,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.7222,
+            "p_vs_majority": 0.006485
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 73,
+            "total": 156,
+            "preservation": 0.4679,
+            "ci95": [
+              0.3914,
+              0.5461
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.2179,
+            "null_rate": 0.25,
+            "z_vs_majority": 6.2866,
+            "p_vs_majority": 0.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 76,
+            "total": 156,
+            "preservation": 0.4872,
+            "ci95": [
+              0.41,
+              0.565
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0128,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.3203,
+            "p_vs_majority": 0.748774
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 74,
+            "total": 156,
+            "preservation": 0.4744,
+            "ci95": [
+              0.3976,
+              0.5524
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.2244,
+            "null_rate": 0.25,
+            "z_vs_majority": 6.4715,
+            "p_vs_majority": 0.0
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 75,
+            "total": 156,
+            "preservation": 0.4808,
+            "ci95": [
+              0.4038,
+              0.5587
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0192,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.4804,
+            "p_vs_majority": 0.630954
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 54,
+            "total": 156,
+            "preservation": 0.3462,
+            "ci95": [
+              0.276,
+              0.4237
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0962,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.7735,
+            "p_vs_majority": 0.005546
+          }
+        }
+      },
+      "COMB_K2": {
+        "K": 2,
+        "bits": 1.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 75,
+        "total": 156,
+        "preservation": 0.4808,
+        "ci95": [
+          0.4038,
+          0.5587
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          78,
+          78
+        ],
+        "majority_baseline": 0.5,
+        "net_gain": -0.0192,
+        "null_rate": 0.5,
+        "z_vs_majority": -0.4804,
+        "p_vs_majority": 0.630954
+      },
+      "COMB_K4": {
+        "K": 4,
+        "bits": 2.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 54,
+        "total": 156,
+        "preservation": 0.3462,
+        "ci95": [
+          0.276,
+          0.4237
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "majority_baseline": 0.25,
+        "net_gain": 0.0962,
+        "null_rate": 0.25,
+        "z_vs_majority": 2.7735,
+        "p_vs_majority": 0.005546
+      }
+    },
+    {
+      "condition": "feature_noise_0.10",
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 72,
+            "total": 156,
+            "preservation": 0.4615,
+            "ci95": [
+              0.3852,
+              0.5398
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0385,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.9608,
+            "p_vs_majority": 0.336668
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 48,
+            "total": 156,
+            "preservation": 0.3077,
+            "ci95": [
+              0.2406,
+              0.384
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0577,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.6641,
+            "p_vs_majority": 0.096092
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 98,
+            "total": 156,
+            "preservation": 0.6282,
+            "ci95": [
+              0.5501,
+              0.7001
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1282,
+            "null_rate": 0.5,
+            "z_vs_majority": 3.2026,
+            "p_vs_majority": 0.001362
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 62,
+            "total": 156,
+            "preservation": 0.3974,
+            "ci95": [
+              0.324,
+              0.4758
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1474,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.2527,
+            "p_vs_majority": 2.1e-05
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 102,
+            "total": 156,
+            "preservation": 0.6538,
+            "ci95": [
+              0.5763,
+              0.724
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1538,
+            "null_rate": 0.5,
+            "z_vs_majority": 3.8431,
+            "p_vs_majority": 0.000122
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 63,
+            "total": 156,
+            "preservation": 0.4038,
+            "ci95": [
+              0.3301,
+              0.4823
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1538,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.4376,
+            "p_vs_majority": 9e-06
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 92,
+            "total": 156,
+            "preservation": 0.5897,
+            "ci95": [
+              0.5113,
+              0.6639
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0897,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.2418,
+            "p_vs_majority": 0.024975
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 67,
+            "total": 156,
+            "preservation": 0.4295,
+            "ci95": [
+              0.3544,
+              0.5079
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1795,
+            "null_rate": 0.25,
+            "z_vs_majority": 5.1772,
+            "p_vs_majority": 0.0
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 81,
+            "total": 156,
+            "preservation": 0.5192,
+            "ci95": [
+              0.4413,
+              0.5962
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0192,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.4804,
+            "p_vs_majority": 0.630954
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 57,
+            "total": 156,
+            "preservation": 0.3654,
+            "ci95": [
+              0.2939,
+              0.4433
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1154,
+            "null_rate": 0.25,
+            "z_vs_majority": 3.3282,
+            "p_vs_majority": 0.000874
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 73,
+            "total": 156,
+            "preservation": 0.4679,
+            "ci95": [
+              0.3914,
+              0.5461
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0321,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.8006,
+            "p_vs_majority": 0.42334
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 47,
+            "total": 156,
+            "preservation": 0.3013,
+            "ci95": [
+              0.2348,
+              0.3773
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0513,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.4792,
+            "p_vs_majority": 0.139087
+          }
+        }
+      },
+      "COMB_K2": {
+        "K": 2,
+        "bits": 1.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 73,
+        "total": 156,
+        "preservation": 0.4679,
+        "ci95": [
+          0.3914,
+          0.5461
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          78,
+          78
+        ],
+        "majority_baseline": 0.5,
+        "net_gain": -0.0321,
+        "null_rate": 0.5,
+        "z_vs_majority": -0.8006,
+        "p_vs_majority": 0.42334
+      },
+      "COMB_K4": {
+        "K": 4,
+        "bits": 2.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 47,
+        "total": 156,
+        "preservation": 0.3013,
+        "ci95": [
+          0.2348,
+          0.3773
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "majority_baseline": 0.25,
+        "net_gain": 0.0513,
+        "null_rate": 0.25,
+        "z_vs_majority": 1.4792,
+        "p_vs_majority": 0.139087
+      }
+    },
+    {
+      "condition": "feature_noise_0.20",
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 75,
+            "total": 156,
+            "preservation": 0.4808,
+            "ci95": [
+              0.4038,
+              0.5587
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0192,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.4804,
+            "p_vs_majority": 0.630954
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 48,
+            "total": 156,
+            "preservation": 0.3077,
+            "ci95": [
+              0.2406,
+              0.384
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0577,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.6641,
+            "p_vs_majority": 0.096092
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 93,
+            "total": 156,
+            "preservation": 0.5962,
+            "ci95": [
+              0.5177,
+              0.6699
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0962,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.4019,
+            "p_vs_majority": 0.016309
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 55,
+            "total": 156,
+            "preservation": 0.3526,
+            "ci95": [
+              0.282,
+              0.4303
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1026,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.9584,
+            "p_vs_majority": 0.003092
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 100,
+            "total": 156,
+            "preservation": 0.641,
+            "ci95": [
+              0.5632,
+              0.7121
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.141,
+            "null_rate": 0.5,
+            "z_vs_majority": 3.5228,
+            "p_vs_majority": 0.000427
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 63,
+            "total": 156,
+            "preservation": 0.4038,
+            "ci95": [
+              0.3301,
+              0.4823
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1538,
+            "null_rate": 0.25,
+            "z_vs_majority": 4.4376,
+            "p_vs_majority": 9e-06
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 90,
+            "total": 156,
+            "preservation": 0.5769,
+            "ci95": [
+              0.4985,
+              0.6517
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0769,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.9215,
+            "p_vs_majority": 0.054664
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 50,
+            "total": 156,
+            "preservation": 0.3205,
+            "ci95": [
+              0.2524,
+              0.3973
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0705,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.0339,
+            "p_vs_majority": 0.041962
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 84,
+            "total": 156,
+            "preservation": 0.5385,
+            "ci95": [
+              0.4602,
+              0.6148
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0385,
+            "null_rate": 0.5,
+            "z_vs_majority": 0.9608,
+            "p_vs_majority": 0.336668
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 52,
+            "total": 156,
+            "preservation": 0.3333,
+            "ci95": [
+              0.2641,
+              0.4105
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0833,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.4037,
+            "p_vs_majority": 0.01623
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 73,
+            "total": 156,
+            "preservation": 0.4679,
+            "ci95": [
+              0.3914,
+              0.5461
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0321,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.8006,
+            "p_vs_majority": 0.42334
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 45,
+            "total": 156,
+            "preservation": 0.2885,
+            "ci95": [
+              0.2231,
+              0.364
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0385,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.1094,
+            "p_vs_majority": 0.267257
+          }
+        }
+      },
+      "COMB_K2": {
+        "K": 2,
+        "bits": 1.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 73,
+        "total": 156,
+        "preservation": 0.4679,
+        "ci95": [
+          0.3914,
+          0.5461
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          78,
+          78
+        ],
+        "majority_baseline": 0.5,
+        "net_gain": -0.0321,
+        "null_rate": 0.5,
+        "z_vs_majority": -0.8006,
+        "p_vs_majority": 0.42334
+      },
+      "COMB_K4": {
+        "K": 4,
+        "bits": 2.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 45,
+        "total": 156,
+        "preservation": 0.2885,
+        "ci95": [
+          0.2231,
+          0.364
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "majority_baseline": 0.25,
+        "net_gain": 0.0385,
+        "null_rate": 0.25,
+        "z_vs_majority": 1.1094,
+        "p_vs_majority": 0.267257
+      }
+    },
+    {
+      "condition": "feature_noise_0.40",
+      "invariants": {
+        "MOM": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 74,
+            "total": 156,
+            "preservation": 0.4744,
+            "ci95": [
+              0.3976,
+              0.5524
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0256,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.6405,
+            "p_vs_majority": 0.521839
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 44,
+            "total": 156,
+            "preservation": 0.2821,
+            "ci95": [
+              0.2173,
+              0.3572
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0321,
+            "null_rate": 0.25,
+            "z_vs_majority": 0.9245,
+            "p_vs_majority": 0.355226
+          }
+        },
+        "DEG": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 87,
+            "total": 156,
+            "preservation": 0.5577,
+            "ci95": [
+              0.4793,
+              0.6333
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0577,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.4412,
+            "p_vs_majority": 0.149541
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 45,
+            "total": 156,
+            "preservation": 0.2885,
+            "ci95": [
+              0.2231,
+              0.364
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0385,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.1094,
+            "p_vs_majority": 0.267257
+          }
+        },
+        "LAM2": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 96,
+            "total": 156,
+            "preservation": 0.6154,
+            "ci95": [
+              0.5371,
+              0.6881
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.1154,
+            "null_rate": 0.5,
+            "z_vs_majority": 2.8823,
+            "p_vs_majority": 0.003948
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 55,
+            "total": 156,
+            "preservation": 0.3526,
+            "ci95": [
+              0.282,
+              0.4303
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.1026,
+            "null_rate": 0.25,
+            "z_vs_majority": 2.9584,
+            "p_vs_majority": 0.003092
+          }
+        },
+        "WIEN": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 86,
+            "total": 156,
+            "preservation": 0.5513,
+            "ci95": [
+              0.4729,
+              0.6272
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0513,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.281,
+            "p_vs_majority": 0.200185
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 48,
+            "total": 156,
+            "preservation": 0.3077,
+            "ci95": [
+              0.2406,
+              0.384
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0577,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.6641,
+            "p_vs_majority": 0.096092
+          }
+        },
+        "H0": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 87,
+            "total": 156,
+            "preservation": 0.5577,
+            "ci95": [
+              0.4793,
+              0.6333
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": 0.0577,
+            "null_rate": 0.5,
+            "z_vs_majority": 1.4412,
+            "p_vs_majority": 0.149541
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 45,
+            "total": 156,
+            "preservation": 0.2885,
+            "ci95": [
+              0.2231,
+              0.364
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0385,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.1094,
+            "p_vs_majority": 0.267257
+          }
+        },
+        "COMB": {
+          "K2": {
+            "K": 2,
+            "bits": 1.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 75,
+            "total": 156,
+            "preservation": 0.4808,
+            "ci95": [
+              0.4038,
+              0.5587
+            ],
+            "effective_K": 2,
+            "cluster_sizes": [
+              78,
+              78
+            ],
+            "majority_baseline": 0.5,
+            "net_gain": -0.0192,
+            "null_rate": 0.5,
+            "z_vs_majority": -0.4804,
+            "p_vs_majority": 0.630954
+          },
+          "K4": {
+            "K": 4,
+            "bits": 2.0,
+            "codebook": "BALANCED_QUANTILE",
+            "kept": 45,
+            "total": 156,
+            "preservation": 0.2885,
+            "ci95": [
+              0.2231,
+              0.364
+            ],
+            "effective_K": 4,
+            "cluster_sizes": [
+              39,
+              39,
+              39,
+              39
+            ],
+            "majority_baseline": 0.25,
+            "net_gain": 0.0385,
+            "null_rate": 0.25,
+            "z_vs_majority": 1.1094,
+            "p_vs_majority": 0.267257
+          }
+        }
+      },
+      "COMB_K2": {
+        "K": 2,
+        "bits": 1.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 75,
+        "total": 156,
+        "preservation": 0.4808,
+        "ci95": [
+          0.4038,
+          0.5587
+        ],
+        "effective_K": 2,
+        "cluster_sizes": [
+          78,
+          78
+        ],
+        "majority_baseline": 0.5,
+        "net_gain": -0.0192,
+        "null_rate": 0.5,
+        "z_vs_majority": -0.4804,
+        "p_vs_majority": 0.630954
+      },
+      "COMB_K4": {
+        "K": 4,
+        "bits": 2.0,
+        "codebook": "BALANCED_QUANTILE",
+        "kept": 45,
+        "total": 156,
+        "preservation": 0.2885,
+        "ci95": [
+          0.2231,
+          0.364
+        ],
+        "effective_K": 4,
+        "cluster_sizes": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "majority_baseline": 0.25,
+        "net_gain": 0.0385,
+        "null_rate": 0.25,
+        "z_vs_majority": 1.1094,
+        "p_vs_majority": 0.267257
+      }
+    }
+  ],
+  "verdict": {
+    "K2_survivors": [
+      "edge_add_1",
+      "edge_add_2"
+    ],
+    "K4_survivors": [
+      "edge_delete_1"
+    ],
+    "any_four_bit": true,
+    "claim": "平衡码本下逐一列出真正存活的扰动类型，其余一律声明失败"
+  }
+}
