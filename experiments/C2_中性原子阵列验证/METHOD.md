@@ -44,7 +44,26 @@
 | 主要风险 | 热运动导致连接图涨落；Rydberg 阻塞半径不稳定；读出串扰 |
 | 止损 | 机时预算超上限或读出准确率 < 95% → 停止 |
 
-## 6. 纪律
+## 6. 可执行包文件清单（2026-12-22 补齐）
+
+| 文件 | 作用 |
+|---|---|
+| `PREREGISTRATION.md` | 外协预注册：固定指标、阈值、样本量、止损线 |
+| `data_template.csv` | 原始数据记录格式（占位行，非实测数据） |
+| `analyze_c2.py` | 只读 CSV → JSON 回执；样本不足输出 `INSUFFICIENT_DATA` |
+| `BUDGET.md` | 机时请求量、报价字段、合作方候选类型、止损线 |
+
+运行方式：
+
+```bash
+python3 analyze_c2.py --data <原始csv> --out receipt.json
+```
+
+空模板当前回执：`EXTERNAL_NOT_RUN / INSUFFICIENT_DATA`。
+C-3 之后，`LAM2` K=4（经典值 0.3466 > 随机 0.25）列为诊断副实验，
+但不得据此宣称 2 比特可行——主判定仍只检验 `MOM` K=2 的 1 比特单元。
+
+## 7. 纪律
 
 - 未实际执行前，所有结果字段只能是 `EXTERNAL_NOT_RUN`。
 - 不得把协议中的预期值写成实测值。

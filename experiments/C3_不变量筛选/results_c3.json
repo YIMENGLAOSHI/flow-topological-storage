@@ -1,0 +1,178 @@
+{
+  "n": 6,
+  "classes": 156,
+  "preregistered_threshold": 0.5,
+  "primary_K": 4,
+  "tests": [
+    {
+      "invariant": "MOM",
+      "K": 2,
+      "bits": 1.0,
+      "one_vertex_preservation": 0.9936,
+      "two_vertex_preservation": 0.9679,
+      "chance_baseline": 0.5
+    },
+    {
+      "invariant": "MOM",
+      "K": 4,
+      "bits": 2.0,
+      "one_vertex_preservation": 0.6335,
+      "two_vertex_preservation": 0.156,
+      "chance_baseline": 0.25
+    },
+    {
+      "invariant": "MOM",
+      "K": 8,
+      "bits": 3.0,
+      "one_vertex_preservation": 0.2009,
+      "two_vertex_preservation": 0.0573,
+      "chance_baseline": 0.125
+    },
+    {
+      "invariant": "DEG",
+      "K": 2,
+      "bits": 1.0,
+      "one_vertex_preservation": 0.9936,
+      "two_vertex_preservation": 0.9679,
+      "chance_baseline": 0.5
+    },
+    {
+      "invariant": "DEG",
+      "K": 4,
+      "bits": 2.0,
+      "one_vertex_preservation": 0.3985,
+      "two_vertex_preservation": 0.2662,
+      "chance_baseline": 0.25
+    },
+    {
+      "invariant": "DEG",
+      "K": 8,
+      "bits": 3.0,
+      "one_vertex_preservation": 0.1891,
+      "two_vertex_preservation": 0.0944,
+      "chance_baseline": 0.125
+    },
+    {
+      "invariant": "LAM2",
+      "K": 2,
+      "bits": 1.0,
+      "one_vertex_preservation": 0.9936,
+      "two_vertex_preservation": 0.9679,
+      "chance_baseline": 0.5
+    },
+    {
+      "invariant": "LAM2",
+      "K": 4,
+      "bits": 2.0,
+      "one_vertex_preservation": 0.3665,
+      "two_vertex_preservation": 0.3466,
+      "chance_baseline": 0.25
+    },
+    {
+      "invariant": "LAM2",
+      "K": 8,
+      "bits": 3.0,
+      "one_vertex_preservation": 0.2767,
+      "two_vertex_preservation": 0.2585,
+      "chance_baseline": 0.125
+    },
+    {
+      "invariant": "WIEN",
+      "K": 2,
+      "bits": 1.0,
+      "one_vertex_preservation": 0.3333,
+      "two_vertex_preservation": 0.3333,
+      "chance_baseline": 0.5
+    },
+    {
+      "invariant": "WIEN",
+      "K": 4,
+      "bits": 2.0,
+      "one_vertex_preservation": 0.2831,
+      "two_vertex_preservation": 0.2821,
+      "chance_baseline": 0.25
+    },
+    {
+      "invariant": "WIEN",
+      "K": 8,
+      "bits": 3.0,
+      "one_vertex_preservation": 0.1571,
+      "two_vertex_preservation": 0.1346,
+      "chance_baseline": 0.125
+    },
+    {
+      "invariant": "H0",
+      "K": 2,
+      "bits": 1.0,
+      "one_vertex_preservation": 0.9167,
+      "two_vertex_preservation": 0.5991,
+      "chance_baseline": 0.5
+    },
+    {
+      "invariant": "H0",
+      "K": 4,
+      "bits": 2.0,
+      "one_vertex_preservation": 0.0962,
+      "two_vertex_preservation": 0.0415,
+      "chance_baseline": 0.25
+    },
+    {
+      "invariant": "H0",
+      "K": 8,
+      "bits": 3.0,
+      "one_vertex_preservation": 0.0962,
+      "two_vertex_preservation": 0.0415,
+      "chance_baseline": 0.125
+    },
+    {
+      "invariant": "COMB",
+      "K": 2,
+      "bits": 1.0,
+      "one_vertex_preservation": 0.9936,
+      "two_vertex_preservation": 0.9679,
+      "chance_baseline": 0.5
+    },
+    {
+      "invariant": "COMB",
+      "K": 4,
+      "bits": 2.0,
+      "one_vertex_preservation": 0.6656,
+      "two_vertex_preservation": 0.1509,
+      "chance_baseline": 0.25
+    },
+    {
+      "invariant": "COMB",
+      "K": 8,
+      "bits": 3.0,
+      "one_vertex_preservation": 0.1934,
+      "two_vertex_preservation": 0.0526,
+      "chance_baseline": 0.125
+    }
+  ],
+  "verdict": {
+    "H_C3a_breakthrough": false,
+    "H_C3b_one_bit_ceiling": true,
+    "apparatus_valid": true,
+    "claim": "1 比特为本图族/扰动模型下的实际上限",
+    "scope": "n=6, 156 unlabelled graphs, isolate-vertex perturbation only",
+    "seconds": 14.15
+  },
+  "eligible_candidates": [
+    "COMB",
+    "DEG",
+    "H0",
+    "LAM2",
+    "MOM"
+  ],
+  "eliminated_candidates": [
+    "WIEN"
+  ],
+  "best_primary": {
+    "invariant": "LAM2",
+    "K": 4,
+    "bits": 2.0,
+    "one_vertex_preservation": 0.3665,
+    "two_vertex_preservation": 0.3466,
+    "chance_baseline": 0.25
+  }
+}

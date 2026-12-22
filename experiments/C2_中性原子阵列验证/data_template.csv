@@ -1,0 +1,2 @@
+﻿run_id,condition,symbol_written,symbol_read,readout_confidence,sigma_separation,atom_count,timestamp,notes
+EXTERNAL_NOT_RUN,EXTERNAL_NOT_RUN,EXTERNAL_NOT_RUN,EXTERNAL_NOT_RUN,EXTERNAL_NOT_RUN,EXTERNAL_NOT_RUN,EXTERNAL_NOT_RUN,EXTERNAL_NOT_RUN,此行为占位符；实际数据请另存文件并原样归档

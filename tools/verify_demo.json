@@ -1,0 +1,12 @@
+{
+  "protocol": "FTS-PROTO-0.1",
+  "invariant": "MOM",
+  "K": 2,
+  "classes": 156,
+  "vertices_removed": 2,
+  "trials": 2340,
+  "preservation": 0.9679,
+  "chance_baseline": 0.5,
+  "verdict": "PASS",
+  "scope": "classical graph model; not a physical platform measurement"
+}
