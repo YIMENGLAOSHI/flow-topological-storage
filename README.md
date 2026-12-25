@@ -1,5 +1,7 @@
 # 流动拓扑存储 · Flow Topological Storage
 
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 > `research-os` 流水线的第一个项目 · 编号 18 · 2026-12-22
 > 状态：`CORRECTED -> RE-VERIFIED` —— C-4~C-8 证伪「1 比特」后，
 > C-9 标准方法极限实验**推翻「1 比特天花板」**：λ₂/聚类系数平衡码本下
