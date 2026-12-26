@@ -1,0 +1,389 @@
+{
+ "experiment": "C-13",
+ "protocol": "METHOD.md (PREREGISTERED before run)",
+ "sealed_claim": "P-2026-12-26-06",
+ "seal_anchor": "github:YIMENGLAOSHI/heng:4f20941d2c1f800292634efb8228e1b00de75c74:ledger/blind.jsonl",
+ "density": 0.25,
+ "K": 4,
+ "ns_old_from_c12": [
+  24,
+  28,
+  32
+ ],
+ "ns_new": [
+  36,
+  40
+ ],
+ "thresholds": {
+  "beta_min": 0.7,
+  "r2_min": 0.5,
+  "min_usable": 6
+ },
+ "cells": [
+  {
+   "n": 24,
+   "invariant": "TRANS",
+   "source": "C-12 (sealed)",
+   "effective_K": 4,
+   "k_star": 6,
+   "f_star": 0.25,
+   "at_grid_ceiling": false,
+   "ks_tested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ks_pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "n": 24,
+   "invariant": "LAM2",
+   "source": "C-12 (sealed)",
+   "effective_K": 4,
+   "k_star": 4,
+   "f_star": 0.1667,
+   "at_grid_ceiling": false,
+   "ks_tested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ks_pass": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "n": 28,
+   "invariant": "TRANS",
+   "source": "C-12 (sealed)",
+   "effective_K": 4,
+   "k_star": 3,
+   "f_star": 0.1071,
+   "at_grid_ceiling": false,
+   "ks_tested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ks_pass": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "n": 28,
+   "invariant": "LAM2",
+   "source": "C-12 (sealed)",
+   "effective_K": 4,
+   "k_star": 5,
+   "f_star": 0.1786,
+   "at_grid_ceiling": false,
+   "ks_tested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ks_pass": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "n": 32,
+   "invariant": "TRANS",
+   "source": "C-12 (sealed)",
+   "effective_K": 4,
+   "k_star": 7,
+   "f_star": 0.2188,
+   "at_grid_ceiling": false,
+   "ks_tested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ks_pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "n": 32,
+   "invariant": "LAM2",
+   "source": "C-12 (sealed)",
+   "effective_K": 4,
+   "k_star": 6,
+   "f_star": 0.1875,
+   "at_grid_ceiling": false,
+   "ks_tested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ks_pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "n": 36,
+   "invariant": "TRANS",
+   "effective_K": 4,
+   "k_star": 8,
+   "f_star": 0.2222,
+   "at_grid_ceiling": false,
+   "ks_tested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ks_pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "n": 36,
+   "invariant": "LAM2",
+   "effective_K": 4,
+   "k_star": 7,
+   "f_star": 0.1944,
+   "at_grid_ceiling": false,
+   "ks_tested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ks_pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "n": 40,
+   "invariant": "TRANS",
+   "effective_K": 4,
+   "k_star": 8,
+   "f_star": 0.2,
+   "at_grid_ceiling": false,
+   "ks_tested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ks_pass": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "n": 40,
+   "invariant": "LAM2",
+   "effective_K": 4,
+   "k_star": 10,
+   "f_star": 0.25,
+   "at_grid_ceiling": false,
+   "ks_tested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ks_pass": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ ],
+ "usable": [
+  {
+   "n": 24,
+   "invariant": "TRANS",
+   "k_star": 6,
+   "f_star": 0.25
+  },
+  {
+   "n": 24,
+   "invariant": "LAM2",
+   "k_star": 4,
+   "f_star": 0.1667
+  },
+  {
+   "n": 28,
+   "invariant": "TRANS",
+   "k_star": 3,
+   "f_star": 0.1071
+  },
+  {
+   "n": 28,
+   "invariant": "LAM2",
+   "k_star": 5,
+   "f_star": 0.1786
+  },
+  {
+   "n": 32,
+   "invariant": "TRANS",
+   "k_star": 7,
+   "f_star": 0.2188
+  },
+  {
+   "n": 32,
+   "invariant": "LAM2",
+   "k_star": 6,
+   "f_star": 0.1875
+  },
+  {
+   "n": 36,
+   "invariant": "TRANS",
+   "k_star": 8,
+   "f_star": 0.2222
+  },
+  {
+   "n": 36,
+   "invariant": "LAM2",
+   "k_star": 7,
+   "f_star": 0.1944
+  },
+  {
+   "n": 40,
+   "invariant": "TRANS",
+   "k_star": 8,
+   "f_star": 0.2
+  },
+  {
+   "n": 40,
+   "invariant": "LAM2",
+   "k_star": 10,
+   "f_star": 0.25
+  }
+ ],
+ "regression": {
+  "beta": 1.4285,
+  "r2": 0.5779,
+  "n_points": 10
+ },
+ "verdict": "supported",
+ "reason": "beta=1.428 (>=0.70? True) ｜ R2=0.578 (>=0.50? True)"
+}
